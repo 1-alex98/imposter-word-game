@@ -1,0 +1,602 @@
+[
+  {
+    "word": "Dog",
+    "hint": "pet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cat",
+    "hint": "pet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rabbit",
+    "hint": "pet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hamster",
+    "hint": "pet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Goldfish",
+    "hint": "pet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Guinea pig",
+    "hint": "pet",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Parrot",
+    "hint": "pet",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cow",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pig",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sheep",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Horse",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Duck",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Goat",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Donkey",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rooster",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Goose",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Turkey",
+    "hint": "farm animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lamb",
+    "hint": "farm animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Piglet",
+    "hint": "farm animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lion",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tiger",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bear",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wolf",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fox",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Elephant",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Monkey",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Giraffe",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zebra",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Deer",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Snake",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Crocodile",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kangaroo",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Panda",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Squirrel",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mouse",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rat",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hippo",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gorilla",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Camel",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rhino",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leopard",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Polar bear",
+    "hint": "wild animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cheetah",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hyena",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Koala",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hedgehog",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bat",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Moose",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wild boar",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Raccoon",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Beaver",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Otter",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bison",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chimpanzee",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sloth",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Meerkat",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reindeer",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lizard",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chameleon",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cobra",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Alligator",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skunk",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Orangutan",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Llama",
+    "hint": "wild animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bird",
+    "hint": "animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eagle",
+    "hint": "bird",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Owl",
+    "hint": "bird",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Penguin",
+    "hint": "bird",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Swan",
+    "hint": "bird",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pigeon",
+    "hint": "bird",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Crow",
+    "hint": "bird",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seagull",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flamingo",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Peacock",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Woodpecker",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ostrich",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pelican",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hawk",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vulture",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stork",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hummingbird",
+    "hint": "bird",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shark",
+    "hint": "sea animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Whale",
+    "hint": "sea animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dolphin",
+    "hint": "sea animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Octopus",
+    "hint": "sea animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Crab",
+    "hint": "sea animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seal",
+    "hint": "sea animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jellyfish",
+    "hint": "sea animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Starfish",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seahorse",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Squid",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Walrus",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Turtle",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sea lion",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stingray",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Oyster",
+    "hint": "sea animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bee",
+    "hint": "insect",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ant",
+    "hint": "insect",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spider",
+    "hint": "small animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Butterfly",
+    "hint": "insect",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fly",
+    "hint": "insect",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mosquito",
+    "hint": "insect",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Worm",
+    "hint": "small animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Snail",
+    "hint": "small animal",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ladybug",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wasp",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Beetle",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Grasshopper",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dragonfly",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cockroach",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Caterpillar",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scorpion",
+    "hint": "small animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cricket",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Moth",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Slug",
+    "hint": "small animal",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Firefly",
+    "hint": "insect",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Frog",
+    "hint": "amphibian",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toad",
+    "hint": "amphibian",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tortoise",
+    "hint": "reptile",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dinosaur",
+    "hint": "reptile",
+    "difficulty": "easy"
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "word": "Kopf",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Haar",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gesicht",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Auge",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ohr",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nase",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mund",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zahn",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zunge",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lippe",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hals",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schulter",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Arm",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ellbogen",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hand",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Finger",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Daumen",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fingernagel",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bauch",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rücken",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bein",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knie",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fuß",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zeh",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Herz",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Haut",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knochen",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stirn",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wange",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bart",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brust",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Po",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gehirn",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lunge",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magen",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blut",
+    "hint": "Körperteil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nacken",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kinn",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Augenbraue",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wimper",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Handgelenk",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Knöchel",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ferse",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wade",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Oberschenkel",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hüfte",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Taille",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Leber",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Niere",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Muskel",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rippe",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wirbelsäule",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schädel",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gaumen",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nabel",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pupille",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Darm",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gelenk",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fußsohle",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Handfläche",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zeigefinger",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sehne",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ader",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gebiss",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Achsel",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schläfe",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blase",
+    "hint": "Körperteil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Husten",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schnupfen",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fieber",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Grippe",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kopfschmerzen",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bauchschmerzen",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zahnschmerzen",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Erkältung",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Allergie",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenbrand",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schmerz",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wunde",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Beule",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Narbe",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heuschnupfen",
+    "hint": "Krankheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Migräne",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Asthma",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Diabetes",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Herzinfarkt",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schlaganfall",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blinddarm",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lungenentzündung",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Magen-Darm-Grippe",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Windpocken",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Masern",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karies",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bruch",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zerrung",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ausschlag",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kater",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gehirnerschütterung",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Heiserkeit",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schluckauf",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Krampf",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schwindel",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ohnmacht",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nasenbluten",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hexenschuss",
+    "hint": "Krankheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tablette",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pflaster",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spritze",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Verband",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Impfung",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fieberthermometer",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rezept",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Salbe",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gips",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krücke",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rollstuhl",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Medikament",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Operation",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Röntgenbild",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blutdruck",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tropfen",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vitamin",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Diät",
+    "hint": "Gesundheit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zäpfchen",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Infusion",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stethoskop",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blutprobe",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Narkose",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Krankenschein",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nasenspray",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schmerzmittel",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Antibiotikum",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zahnspange",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hörgerät",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kontaktlinse",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rollator",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mundschutz",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Heilpflanze",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Massage",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Physiotherapie",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schlafmittel",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kreislauf",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Impfpass",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schwangerschaft",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Erste Hilfe",
+    "hint": "Gesundheit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zahnbürste",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zahnpasta",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shampoo",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Duschgel",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Deo",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kamm",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Haarbürste",
+    "hint": "Hygiene",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Taschentuch",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toilettenpapier",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Parfüm",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Creme",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rasierer",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Waschlappen",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zahnseide",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Föhn",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schminke",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lippenstift",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnencreme",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mundspülung",
+    "hint": "Hygiene",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Watte",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Haarspray",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nagellack",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pinzette",
+    "hint": "Hygiene",
+    "difficulty": "easy"
+  }
+]

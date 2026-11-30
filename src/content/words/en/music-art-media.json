@@ -1,0 +1,562 @@
+[
+  {
+    "word": "Guitar",
+    "hint": "instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Piano",
+    "hint": "instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Drum",
+    "hint": "instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Violin",
+    "hint": "instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trumpet",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flute",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Saxophone",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Harp",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cello",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Accordion",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Harmonica",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Organ",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Clarinet",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Trombone",
+    "hint": "instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Keyboard",
+    "hint": "instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Song",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Music",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Band",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Concert",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Festival",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Orchestra",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Choir",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Opera",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jazz",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Melody",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lyrics",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rhythm",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Microphone",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Headphones",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Speaker",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Album",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Playlist",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Karaoke",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lullaby",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Anthem",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Disco",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sheet music",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vinyl record",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jukebox",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stage",
+    "hint": "music",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Encore",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Duet",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Symphony",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Musical",
+    "hint": "music",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Movie",
+    "hint": "film",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Director",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Screen",
+    "hint": "film",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trailer",
+    "hint": "film",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Comedy",
+    "hint": "film",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Horror movie",
+    "hint": "film",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cartoon",
+    "hint": "film",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Documentary",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sequel",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Subtitles",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Western",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thriller",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Soundtrack",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stuntman",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Film set",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Camera crew",
+    "hint": "film",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Television",
+    "hint": "TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Remote control",
+    "hint": "TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "News",
+    "hint": "TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Series",
+    "hint": "TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Soap opera",
+    "hint": "TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Quiz show",
+    "hint": "TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reality show",
+    "hint": "TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Commercial",
+    "hint": "TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Channel",
+    "hint": "TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Talk show",
+    "hint": "TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Radio",
+    "hint": "media",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Podcast",
+    "hint": "media",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Newspaper",
+    "hint": "media",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magazine",
+    "hint": "media",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Headline",
+    "hint": "media",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Interview",
+    "hint": "media",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Poster",
+    "hint": "media",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Billboard",
+    "hint": "media",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Influencer",
+    "hint": "media",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Video",
+    "hint": "media",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Picture",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Portrait",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sculpture",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drawing",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sketch",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gallery",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Exhibition",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Graffiti",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Photograph",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mosaic",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Comic",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Puppet",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Palette",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Book",
+    "hint": "media",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Novel",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Poem",
+    "hint": "book",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Diary",
+    "hint": "book",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fairy tale",
+    "hint": "book",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dictionary",
+    "hint": "book",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Biography",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bestseller",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Encyclopedia",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Poet",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chapter",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Audiobook",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Detective story",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Library card",
+    "hint": "book",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Theatre play",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ballet",
+    "hint": "art",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dance",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Circus",
+    "hint": "art",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magic trick",
+    "hint": "art",
+    "difficulty": "easy"
+  }
+]

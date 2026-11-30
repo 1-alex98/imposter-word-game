@@ -1,0 +1,827 @@
+[
+  {
+    "word": "Regen",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schnee",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wind",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sturm",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gewitter",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blitz",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Donner",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nebel",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wolke",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Regenbogen",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hagel",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Frost",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hitze",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schneeflocke",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Regentropfen",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schneemann",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pfütze",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenschein",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kälte",
+    "hint": "Wetter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Orkan",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tornado",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dürre",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tau",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Windstille",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schneesturm",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eiszapfen",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Glatteis",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nieselregen",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hitzewelle",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Monsun",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schauer",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dunst",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sturmflut",
+    "hint": "Wetter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sonne",
+    "hint": "Himmel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mond",
+    "hint": "Himmel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stern",
+    "hint": "Himmel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Himmel",
+    "hint": "Natur",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenuntergang",
+    "hint": "Himmel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenaufgang",
+    "hint": "Himmel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vollmond",
+    "hint": "Himmel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sternschnuppe",
+    "hint": "Himmel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenfinsternis",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mondfinsternis",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Milchstraße",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Polarlicht",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Morgenröte",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Abenddämmerung",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Horizont",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sternbild",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Halbmond",
+    "hint": "Himmel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Berg",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tal",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wald",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wiese",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Feld",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fluss",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "See",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Meer",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Strand",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Insel",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wüste",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hügel",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bach",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wasserfall",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Höhle",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Küste",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ufer",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dschungel",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sand",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stein",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vulkan",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gletscher",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Teich",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gebirge",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Welle",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Düne",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Felsen",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlucht",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Quelle",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klippe",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gipfel",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lichtung",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Erde",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gras",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Waldrand",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pfad",
+    "hint": "Landschaft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bucht",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lagune",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Steppe",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Savanne",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tundra",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Geysir",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Canyon",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Delta",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flussufer",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bergsee",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stausee",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Steilküste",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Halbinsel",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hochebene",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Watt",
+    "hint": "Landschaft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Baum",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blume",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blatt",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rose",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tulpe",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenblume",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ast",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wurzel",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Busch",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Laub",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eiche",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tanne",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Palme",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kaktus",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Samen",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knospe",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Moos",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Farn",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gänseblümchen",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stamm",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zweig",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blüte",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Birke",
+    "hint": "Pflanze",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Löwenzahn",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Buche",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weide",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ahorn",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kiefer",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fichte",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lilie",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Orchidee",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Veilchen",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Distel",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klee",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Efeu",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schilf",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bambus",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tannenzapfen",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eichel",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seerose",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schneeglöckchen",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Brennnessel",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rinde",
+    "hint": "Pflanze",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Luft",
+    "hint": "Natur",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Feuer",
+    "hint": "Natur",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Regenwald",
+    "hint": "Natur",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lagerfeuer",
+    "hint": "Natur",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Erdbeben",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lawine",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tsunami",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Waldbrand",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ebbe",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flut",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Strömung",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lava",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Asche",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Naturkatastrophe",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sandsturm",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Erdrutsch",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vulkanausbruch",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Treibholz",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Korallenriff",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kristall",
+    "hint": "Natur",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Edelstein",
+    "hint": "Natur",
+    "difficulty": "medium"
+  }
+]

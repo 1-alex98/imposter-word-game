@@ -1,0 +1,342 @@
+[
+  {
+    "word": "Phone",
+    "hint": "device",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Computer",
+    "hint": "device",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Laptop",
+    "hint": "device",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tablet",
+    "hint": "device",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Camera",
+    "hint": "device",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Battery",
+    "hint": "electronics",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Charger",
+    "hint": "electronics",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cable",
+    "hint": "electronics",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Plug",
+    "hint": "electronics",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Socket",
+    "hint": "electronics",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flashlight",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Internet",
+    "hint": "computer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Website",
+    "hint": "computer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "App",
+    "hint": "computer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Robot",
+    "hint": "machine",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Motor",
+    "hint": "machine",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hammer",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Screwdriver",
+    "hint": "tool",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Saw",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Drill",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nail",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Screw",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ladder",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rope",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lock",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shovel",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rake",
+    "hint": "tool",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Axe",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magnet",
+    "hint": "tool",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Metal",
+    "hint": "material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Plastic",
+    "hint": "material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rubber",
+    "hint": "material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Concrete",
+    "hint": "material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Steel",
+    "hint": "material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wire",
+    "hint": "electronics",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toolbox",
+    "hint": "tool",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wi-Fi",
+    "hint": "computer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Smartwatch",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drone",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hard drive",
+    "hint": "computer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "USB stick",
+    "hint": "computer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Router",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Software",
+    "hint": "computer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Webcam",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Walkie-talkie",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Satellite dish",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Generator",
+    "hint": "machine",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Solar panel",
+    "hint": "machine",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wind turbine",
+    "hint": "machine",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tape measure",
+    "hint": "tool",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chainsaw",
+    "hint": "tool",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lawn mower",
+    "hint": "machine",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Padlock",
+    "hint": "tool",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Crane",
+    "hint": "machine",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scanner",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Virtual reality",
+    "hint": "computer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Artificial intelligence",
+    "hint": "computer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fire extinguisher",
+    "hint": "tool",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stopwatch",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Binoculars",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Telescope",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aluminium",
+    "hint": "material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Copper",
+    "hint": "material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Duct tape",
+    "hint": "material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pump",
+    "hint": "machine",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Antenna",
+    "hint": "device",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pipe",
+    "hint": "material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Joystick",
+    "hint": "device",
+    "difficulty": "medium"
+  }
+]

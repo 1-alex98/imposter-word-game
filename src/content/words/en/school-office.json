@@ -1,0 +1,477 @@
+[
+  {
+    "word": "Pencil",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pen",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eraser",
+    "hint": "stationery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ruler",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Notebook",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Paper",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Scissors",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Glue",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blackboard",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chalk",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Homework",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Exam",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Test",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lesson",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Report card",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bell",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schedule",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Textbook",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Map",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Globe",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Calculator",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pencil case",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pencil sharpener",
+    "hint": "stationery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Marker",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Highlighter",
+    "hint": "stationery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Crayon",
+    "hint": "stationery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Paintbrush",
+    "hint": "stationery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sticker",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Folder",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stapler",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Paper clip",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tape",
+    "hint": "stationery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Envelope",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stamp",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Letter",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Calendar",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Whiteboard",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Projector",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Printer",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Meeting",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Presentation",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Email",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Deadline",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Contract",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Salary",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lunch break",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Overtime",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Application",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Resume",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Office",
+    "hint": "work",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Meeting room",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Elevator",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Name tag",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Business card",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Filing cabinet",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mouse pad",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Recess",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Graduation",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Diploma",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Certificate",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scholarship",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Semester",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lecture",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seminar",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thesis",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Essay",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Quiz",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cheat sheet",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Field trip",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "School bus",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gym class",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Math",
+    "hint": "subject",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Biology",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chemistry",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Physics",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Geography",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Grammar",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spelling",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vocabulary",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Alphabet",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Multiplication",
+    "hint": "subject",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Experiment",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Microscope",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Compass",
+    "hint": "stationery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bookmark",
+    "hint": "stationery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Locker",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cafeteria",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Principal",
+    "hint": "school",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Classmate",
+    "hint": "school",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spreadsheet",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Password",
+    "hint": "office",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Teamwork",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Training",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Promotion",
+    "hint": "office",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Water cooler",
+    "hint": "office",
+    "difficulty": "medium"
+  }
+]

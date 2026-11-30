@@ -1,0 +1,747 @@
+[
+  {
+    "word": "Fußball",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tennis",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwimmen",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skifahren",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Reiten",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tanzen",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Joggen",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boxen",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Handball",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Basketball",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Volleyball",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tischtennis",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Golf",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Turnen",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Klettern",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wandern",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Radfahren",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Segeln",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eishockey",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Angeln",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Judo",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rudern",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Surfen",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlittschuhlaufen",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rodeln",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Yoga",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Karate",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Billard",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bowling",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Minigolf",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Snowboarden",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rugby",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Baseball",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Badminton",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tauchen",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Darts",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kegeln",
+    "hint": "Sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schach",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Domino",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mikado",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Puzzle",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skat",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lotto",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Quiz",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Verstecken",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fangen",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seilspringen",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kartenspiel",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brettspiel",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stadt-Land-Fluss",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schere-Stein-Papier",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bingo",
+    "hint": "Spiel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Puppe",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Teddy",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bauklötze",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Papierdrachen",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rassel",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schaukel",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rutsche",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sandkasten",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ritterburg",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Murmel",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jojo",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trampolin",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seifenblase",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kuscheltier",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schaukelpferd",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Puppenhaus",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wasserpistole",
+    "hint": "Spielzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Malen",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Basteln",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lesen",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fotografieren",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stricken",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kochen",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Backen",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gärtnern",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sammeln",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zocken",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nähen",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Töpfern",
+    "hint": "Hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Camping",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zeichnen",
+    "hint": "Hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ball",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tor",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Netz",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schläger",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ski",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlittschuh",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hantel",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pokal",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Medaille",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pfeife",
+    "hint": "Sportgerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fechten",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bogenschießen",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ringen",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gewichtheben",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hockey",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Polo",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Squash",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Triathlon",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Marathon",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weitsprung",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hochsprung",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Speerwerfen",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Biathlon",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eiskunstlauf",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Curling",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kanufahren",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skispringen",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stabhochsprung",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hürdenlauf",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wasserball",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Windsurfen",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rafting",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bergsteigen",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Slalom",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sprint",
+    "hint": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Solitär",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sudoku",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kreuzworträtsel",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Backgammon",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dame",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pantomime",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tischkicker",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flipper",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Poker",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Roulette",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rätsel",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gesellschaftsspiel",
+    "hint": "Spiel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Steckenpferd",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kaleidoskop",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bumerang",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stelzen",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kaufladen",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hampelmann",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Modelleisenbahn",
+    "hint": "Spielzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schnitzen",
+    "hint": "Hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Origami",
+    "hint": "Hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Imkerei",
+    "hint": "Hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Modellbau",
+    "hint": "Hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Geocaching",
+    "hint": "Hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Boxsack",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Surfbrett",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bogen",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Golfschläger",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tennisschläger",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kletterseil",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stoppuhr",
+    "hint": "Sportgerät",
+    "difficulty": "medium"
+  }
+]

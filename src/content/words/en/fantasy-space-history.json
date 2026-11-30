@@ -1,0 +1,457 @@
+[
+  {
+    "word": "Dragon",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Witch",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wizard",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fairy",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Giant",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dwarf",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vampire",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zombie",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mermaid",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Unicorn",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Monster",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Devil",
+    "hint": "fantasy creature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Werewolf",
+    "hint": "fantasy creature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Troll",
+    "hint": "fantasy creature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Goblin",
+    "hint": "fantasy creature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Phoenix",
+    "hint": "fantasy creature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Centaur",
+    "hint": "fantasy creature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Genie",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Princess",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Prince",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "King",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Queen",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Throne",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Magic",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spell",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Potion",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wand",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Treasure",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knight",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sword",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shield",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Armor",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dungeon",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Magic carpet",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Legend",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Curse",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Crystal ball",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Magic mirror",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Treasure map",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hero",
+    "hint": "fairy tale",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Villain",
+    "hint": "fairy tale",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Space",
+    "hint": "science",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Planet",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Galaxy",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rocket",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Astronaut",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spaceship",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Satellite",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Alien",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "UFO",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Asteroid",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Black hole",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Space station",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mars",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Saturn",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jupiter",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Venus",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Milky Way",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Universe",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Orbit",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Big Bang",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Moon landing",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Time machine",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Supernova",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shooting star",
+    "hint": "space",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Space probe",
+    "hint": "space",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mummy",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pharaoh",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gladiator",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Colosseum",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Viking",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Caveman",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Emperor",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Samurai",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Army",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "War",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cannon",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bow and arrow",
+    "hint": "history",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spear",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Catapult",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stone Age",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Middle Ages",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ancient Rome",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Revolution",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Empire",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dynasty",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Great Wall",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drawbridge",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ruins",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Archaeologist",
+    "hint": "history",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cave painting",
+    "hint": "history",
+    "difficulty": "medium"
+  }
+]

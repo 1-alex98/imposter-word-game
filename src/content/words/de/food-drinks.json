@@ -1,0 +1,667 @@
+[
+  {
+    "word": "Pizza",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pommes",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nudel",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spaghetti",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Suppe",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Burger",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wurst",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Käse",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Butter",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ei",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Reis",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brot",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brötchen",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sandwich",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fleisch",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schinken",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Salami",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fisch",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hähnchen",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Steak",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Döner",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Currywurst",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bratwurst",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lasagne",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Müsli",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Joghurt",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Marmelade",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Honig",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ketchup",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Senf",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mayonnaise",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sauce",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pasta",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schnitzel",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gulasch",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eintopf",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knödel",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brezel",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wasser",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Milch",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kaffee",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tee",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Saft",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Limonade",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cola",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bier",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wein",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sekt",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kakao",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cocktail",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schnaps",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Whisky",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Smoothie",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eistee",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Glühwein",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schokolade",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kuchen",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Torte",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eis",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Keks",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bonbon",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gummibärchen",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pudding",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lutscher",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Waffel",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Donut",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zucker",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kaugummi",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lakritz",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sahne",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Muffin",
+    "hint": "Süßes",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chips",
+    "hint": "Snack",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Popcorn",
+    "hint": "Snack",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Croissant",
+    "hint": "Gebäck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toast",
+    "hint": "Gebäck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Baguette",
+    "hint": "Gebäck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sushi",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Raclette",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fondue",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ravioli",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Risotto",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Falafel",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Paella",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sauerkraut",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spätzle",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rührei",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spiegelei",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bratkartoffeln",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kartoffelsalat",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kartoffelbrei",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rouladen",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sauerbraten",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Leberkäse",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mozzarella",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Parmesan",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Frischkäse",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Quark",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pesto",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Porridge",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cornflakes",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hotdog",
+    "hint": "Essen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wrap",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weißwurst",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schweinebraten",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kaviar",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hummer",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Garnele",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lachs",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thunfisch",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fischstäbchen",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Speck",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Crêpe",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tiramisu",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Strudel",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hefezopf",
+    "hint": "Essen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Prosecco",
+    "hint": "Getränk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wodka",
+    "hint": "Getränk",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Espresso",
+    "hint": "Getränk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cappuccino",
+    "hint": "Getränk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Likör",
+    "hint": "Getränk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weißbier",
+    "hint": "Getränk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Apfelschorle",
+    "hint": "Getränk",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lebkuchen",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Marzipan",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nougat",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karamell",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Berliner",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Käsekuchen",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Apfelstrudel",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Windbeutel",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kaiserschmarrn",
+    "hint": "Süßes",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Knäckebrot",
+    "hint": "Snack",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vollkornbrot",
+    "hint": "Gebäck",
+    "difficulty": "medium"
+  }
+]

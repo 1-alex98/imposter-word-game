@@ -1,0 +1,717 @@
+[
+  {
+    "word": "Kitchen",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bedroom",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bathroom",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Living room",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Garage",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Attic",
+    "hint": "room",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Basement",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Balcony",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hallway",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toilet",
+    "hint": "room",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Door",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Window",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Roof",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wall",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Floor",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ceiling",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stairs",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chimney",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fence",
+    "hint": "house part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bed",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Table",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chair",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sofa",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Desk",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shelf",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wardrobe",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Armchair",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bench",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lamp",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mirror",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Carpet",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Curtain",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pillow",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blanket",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Clock",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Candle",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Key",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bucket",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Broom",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vase",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Picture frame",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Towel",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mattress",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bathtub",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shower",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sink",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Soap",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toothbrush",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toothpaste",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toilet paper",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Razor",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Comb",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shampoo",
+    "hint": "bathroom",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fridge",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Oven",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stove",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Microwave",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dishwasher",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kettle",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toaster",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blender",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Coffee machine",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Freezer",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Plate",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bowl",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cup",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Glass",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mug",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bottle",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fork",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knife",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spoon",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pot",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pan",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Teapot",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tray",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jar",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Basket",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cutting board",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cookbook",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Apron",
+    "hint": "kitchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trash can",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Washing machine",
+    "hint": "household appliance",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Iron",
+    "hint": "household appliance",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vacuum cleaner",
+    "hint": "household appliance",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fan",
+    "hint": "household appliance",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heater",
+    "hint": "household appliance",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Light bulb",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Doorbell",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mailbox",
+    "hint": "household item",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Umbrella stand",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drawer",
+    "hint": "furniture",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dining room",
+    "hint": "room",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Terrace",
+    "hint": "room",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nursery",
+    "hint": "room",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Guest room",
+    "hint": "room",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Laundry room",
+    "hint": "room",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fireplace",
+    "hint": "house part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skylight",
+    "hint": "house part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Doorstep",
+    "hint": "house part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bunk bed",
+    "hint": "furniture",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bookcase",
+    "hint": "furniture",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Coffee table",
+    "hint": "furniture",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rocking chair",
+    "hint": "furniture",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stool",
+    "hint": "furniture",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hammock",
+    "hint": "furniture",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cushion",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Doormat",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ironing board",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Laundry basket",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mop",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sponge",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Candlestick",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Alarm clock",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chandelier",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wallpaper",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Radiator",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bath mat",
+    "hint": "bathroom",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scale",
+    "hint": "bathroom",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Corkscrew",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bottle opener",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Can opener",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rolling pin",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Saucepan",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Teaspoon",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chopsticks",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wine glass",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dish towel",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Egg timer",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pressure cooker",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Food processor",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rice cooker",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sandwich maker",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dryer",
+    "hint": "household appliance",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Smoke detector",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thermostat",
+    "hint": "household item",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wine rack",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Napkin",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tablecloth",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Salt shaker",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lunch box",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thermos",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cocktail shaker",
+    "hint": "kitchen",
+    "difficulty": "medium"
+  }
+]

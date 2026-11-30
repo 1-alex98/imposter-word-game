@@ -1,0 +1,547 @@
+[
+  {
+    "word": "Apfel",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Banane",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Erdbeere",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Traube",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Orange",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Birne",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kirsche",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zitrone",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pfirsich",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ananas",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Melone",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wassermelone",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pflaume",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Himbeere",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mandarine",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kiwi",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mango",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heidelbeere",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brombeere",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Aprikose",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Grapefruit",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Johannisbeere",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stachelbeere",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Feige",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Granatapfel",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kokosnuss",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Avocado",
+    "hint": "Obst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Papaya",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Limette",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Quitte",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dattel",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rosine",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Preiselbeere",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Clementine",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Honigmelone",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rhabarber",
+    "hint": "Obst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karotte",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tomate",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kartoffel",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Salat",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zwiebel",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gurke",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Paprika",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mais",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Erbse",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bohne",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knoblauch",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kürbis",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brokkoli",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blumenkohl",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spinat",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Radieschen",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spargel",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sellerie",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kohl",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lauch",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rote Bete",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zucchini",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Aubergine",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Süßkartoffel",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rettich",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rotkohl",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Weißkohl",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kohlrabi",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fenchel",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rosenkohl",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Artischocke",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mangold",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Feldsalat",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rucola",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eisbergsalat",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ingwer",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Meerrettich",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schalotte",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Frühlingszwiebel",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sojabohne",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Linse",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kichererbse",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Grünkohl",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chinakohl",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wirsing",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kresse",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Walnuss",
+    "hint": "Nuss",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Haselnuss",
+    "hint": "Nuss",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Erdnuss",
+    "hint": "Nuss",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mandel",
+    "hint": "Nuss",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cashew",
+    "hint": "Nuss",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pistazie",
+    "hint": "Nuss",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Paranuss",
+    "hint": "Nuss",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Macadamia",
+    "hint": "Nuss",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Petersilie",
+    "hint": "Kräuter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Basilikum",
+    "hint": "Kräuter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schnittlauch",
+    "hint": "Kräuter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Minze",
+    "hint": "Kräuter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dill",
+    "hint": "Kräuter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rosmarin",
+    "hint": "Kräuter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thymian",
+    "hint": "Kräuter",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Oregano",
+    "hint": "Kräuter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Salbei",
+    "hint": "Kräuter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Koriander",
+    "hint": "Kräuter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Majoran",
+    "hint": "Kräuter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lorbeer",
+    "hint": "Kräuter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bärlauch",
+    "hint": "Kräuter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zitronengras",
+    "hint": "Kräuter",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Olive",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pilz",
+    "hint": "Gemüse",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kastanie",
+    "hint": "Nuss",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Champignon",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chilischote",
+    "hint": "Gemüse",
+    "difficulty": "medium"
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "word": "Party",
+    "hint": "celebration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Birthday",
+    "hint": "celebration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wedding",
+    "hint": "celebration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Anniversary",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Funeral",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Baby shower",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Engagement",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reunion",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Carnival",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Parade",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fireworks",
+    "hint": "celebration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Surprise party",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bachelor party",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Prom",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Farewell party",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Retirement party",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Street party",
+    "hint": "celebration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Christmas",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Easter",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Halloween",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "New Year",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Valentine's Day",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thanksgiving",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mother's Day",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Father's Day",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Christmas Eve",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "New Year's Eve",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ramadan",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Independence Day",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Good Friday",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Easter Monday",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "St. Patrick's Day",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Oktoberfest",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weekend",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Public holiday",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chinese New Year",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Day of the Dead",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Black Friday",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "April Fools' Day",
+    "hint": "holiday",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sunday",
+    "hint": "holiday",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Christmas tree",
+    "hint": "decoration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Present",
+    "hint": "decoration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Advent calendar",
+    "hint": "decoration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Santa Claus",
+    "hint": "decoration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Easter egg",
+    "hint": "decoration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Easter bunny",
+    "hint": "decoration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Confetti",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fairy lights",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gingerbread house",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ornament",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Snowman",
+    "hint": "decoration",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Greeting card",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Trick or treat",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Party hat",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gift wrap",
+    "hint": "decoration",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Election",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flea market",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Christmas market",
+    "hint": "event",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fashion show",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Auction",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Conference",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ceremony",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Opening ceremony",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Award show",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Premiere",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Demonstration",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "World Cup",
+    "hint": "event",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trade fair",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Talent show",
+    "hint": "event",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Summer",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Autumn",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Winter",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Morning",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Evening",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Midnight",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leap year",
+    "hint": "time",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Summer holidays",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Century",
+    "hint": "time",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Decade",
+    "hint": "time",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Countdown",
+    "hint": "time",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Appointment",
+    "hint": "time",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rush hour",
+    "hint": "time",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bedtime",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nap",
+    "hint": "time",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jet lag",
+    "hint": "time",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Time zone",
+    "hint": "time",
+    "difficulty": "medium"
+  }
+]

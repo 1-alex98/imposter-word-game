@@ -1,0 +1,582 @@
+[
+  {
+    "word": "Gitarre",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Klavier",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Geige",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trommel",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flöte",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlagzeug",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trompete",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mundharmonika",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Harfe",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Akkordeon",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blockflöte",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Keyboard",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lied",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Band",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chor",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Noten",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Melodie",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rhythmus",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Album",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Orchester",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Karaoke",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Film",
+    "hint": "Unterhaltung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Serie",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Comic",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zeichentrick",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Werbung",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nachrichten",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Foto",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zeichnung",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gemälde",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skulptur",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Poster",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tattoo",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Graffiti",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Selfie",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wandbild",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Buch",
+    "hint": "Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Roman",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zeitung",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Märchen",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gedicht",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tagebuch",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wörterbuch",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kinderbuch",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tuba",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Posaune",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Triangel",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tamburin",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Xylophon",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cello",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Saxophon",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Klarinette",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Orgel",
+    "hint": "Instrument",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dudelsack",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Banjo",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ukulele",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kontrabass",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Querflöte",
+    "hint": "Instrument",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Oper",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Refrain",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ballade",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schallplatte",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Musical",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Walzer",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Plattenspieler",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kassette",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Playlist",
+    "hint": "Musik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Soundtrack",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ständchen",
+    "hint": "Musik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drehbuch",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Regisseur",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Filmset",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Komödie",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Horrorfilm",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Western",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dokumentation",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thriller",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Soap",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sitcom",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Talkshow",
+    "hint": "Film/TV",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Untertitel",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Synchronisation",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Animationsfilm",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blockbuster",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hauptrolle",
+    "hint": "Film/TV",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Staffelei",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Palette",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aquarell",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karikatur",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mosaik",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Porträt",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stillleben",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ausstellung",
+    "hint": "Kunst",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kunstwerk",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rahmen",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Töpferei",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Collage",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skizze",
+    "hint": "Kunst",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bestseller",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Autor",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hörbuch",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lexikon",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Atlas",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bilderbuch",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kochbuch",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Biografie",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fabel",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kapitel",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klappentext",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schmöker",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Taschenbuch",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Satire",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sachbuch",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schlagzeile",
+    "hint": "Buch/Medien",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Podcast",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magazin",
+    "hint": "Buch/Medien",
+    "difficulty": "easy"
+  }
+]

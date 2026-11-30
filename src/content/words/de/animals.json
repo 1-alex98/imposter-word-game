@@ -1,0 +1,857 @@
+[
+  {
+    "word": "Hund",
+    "hint": "Haustier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Katze",
+    "hint": "Haustier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hamster",
+    "hint": "Haustier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kaninchen",
+    "hint": "Haustier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Meerschweinchen",
+    "hint": "Haustier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Goldfisch",
+    "hint": "Fisch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Welpe",
+    "hint": "Jungtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kätzchen",
+    "hint": "Jungtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wellensittich",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kanarienvogel",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schildkröte",
+    "hint": "Haustier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Papagei",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kuh",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwein",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pferd",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schaf",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ziege",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Huhn",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hahn",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ente",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gans",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Esel",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Küken",
+    "hint": "Jungtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lamm",
+    "hint": "Jungtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kalb",
+    "hint": "Jungtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fohlen",
+    "hint": "Jungtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stier",
+    "hint": "Nutztier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Truthahn",
+    "hint": "Nutztier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ferkel",
+    "hint": "Jungtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pony",
+    "hint": "Nutztier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Löwe",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tiger",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Elefant",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Giraffe",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zebra",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Affe",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bär",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wolf",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fuchs",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hase",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Reh",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eichhörnchen",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Igel",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Maus",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ratte",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krokodil",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nilpferd",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nashorn",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Känguru",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pinguin",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hirsch",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wildschwein",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gorilla",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Panda",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kamel",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fledermaus",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Maulwurf",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eisbär",
+    "hint": "Wildtier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leopard",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gepard",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hyäne",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Luchs",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dachs",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Otter",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Biber",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Marder",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Elch",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Koala",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Faultier",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lama",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Büffel",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Antilope",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schimpanse",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Orang-Utan",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Waschbär",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wiesel",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Murmeltier",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Panther",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Puma",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rentier",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gazelle",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Erdmännchen",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chamäleon",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stachelschwein",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Streifenhörnchen",
+    "hint": "Wildtier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Adler",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eule",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Taube",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spatz",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rabe",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Storch",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwan",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Specht",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Möwe",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pfau",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Strauß",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krähe",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Amsel",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Falke",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kuckuck",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwalbe",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flamingo",
+    "hint": "Vogel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Geier",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kolibri",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pelikan",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kranich",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reiher",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Habicht",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Elster",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Meise",
+    "hint": "Vogel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hai",
+    "hint": "Fisch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wal",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Delfin",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Qualle",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seestern",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Krebs",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krabbe",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Robbe",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tintenfisch",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Muschel",
+    "hint": "Meerestier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Forelle",
+    "hint": "Fisch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Karpfen",
+    "hint": "Fisch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hecht",
+    "hint": "Fisch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seepferdchen",
+    "hint": "Fisch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Frosch",
+    "hint": "Amphibie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kröte",
+    "hint": "Amphibie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rochen",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Walross",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seelöwe",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aal",
+    "hint": "Fisch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Auster",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kabeljau",
+    "hint": "Fisch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hering",
+    "hint": "Fisch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Piranha",
+    "hint": "Fisch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Salamander",
+    "hint": "Amphibie",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schnecke",
+    "hint": "Krabbeltier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Krake",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seeigel",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Orca",
+    "hint": "Meerestier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Biene",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fliege",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mücke",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ameise",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schmetterling",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spinne",
+    "hint": "Krabbeltier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Käfer",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Marienkäfer",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wespe",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Raupe",
+    "hint": "Krabbeltier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wurm",
+    "hint": "Krabbeltier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Floh",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Libelle",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heuschrecke",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Grille",
+    "hint": "Insekt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hummel",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hornisse",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zecke",
+    "hint": "Krabbeltier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Motte",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kakerlake",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skorpion",
+    "hint": "Krabbeltier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Glühwürmchen",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gottesanbeterin",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Laus",
+    "hint": "Insekt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tausendfüßler",
+    "hint": "Krabbeltier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schlange",
+    "hint": "Reptil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eidechse",
+    "hint": "Reptil",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gecko",
+    "hint": "Reptil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Leguan",
+    "hint": "Reptil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kobra",
+    "hint": "Reptil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Python",
+    "hint": "Reptil",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Alligator",
+    "hint": "Reptil",
+    "difficulty": "medium"
+  }
+]

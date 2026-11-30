@@ -1,0 +1,432 @@
+[
+  {
+    "word": "Football",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Basketball",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tennis",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Swimming",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Running",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boxing",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Golf",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skiing",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cycling",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Volleyball",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Baseball",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hockey",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skating",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Surfing",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Diving",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Yoga",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bowling",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Darts",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skateboarding",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Marathon",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rugby",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wrestling",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karate",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gymnastics",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rowing",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sailing",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Climbing",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Archery",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fencing",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Badminton",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Judo",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Snowboarding",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Table tennis",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Horse racing",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stadium",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Medal",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trophy",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Olympics",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Goalkeeper",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tournament",
+    "hint": "sport",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chess",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cards",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Puzzle",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dice",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Domino",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Poker",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lottery",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bingo",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hide-and-seek",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Board game",
+    "hint": "game",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sudoku",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Crossword",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tic-tac-toe",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Roulette",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jackpot",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pinball",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Arcade",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Marbles",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Treasure hunt",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Escape room",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Laser tag",
+    "hint": "game",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ball",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Doll",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Teddy bear",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kite",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Balloon",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Yo-yo",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toy car",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rocking horse",
+    "hint": "toy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skipping rope",
+    "hint": "toy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Camping",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fishing",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hiking",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Painting",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gardening",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knitting",
+    "hint": "hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Photography",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Picnic",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Barbecue",
+    "hint": "hobby",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stamp collecting",
+    "hint": "hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Origami",
+    "hint": "hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Woodworking",
+    "hint": "hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scuba diving",
+    "hint": "hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skydiving",
+    "hint": "hobby",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Champion",
+    "hint": "sport",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Race",
+    "hint": "sport",
+    "difficulty": "easy"
+  }
+]

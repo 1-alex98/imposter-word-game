@@ -35,7 +35,11 @@ describe.skipIf(!existsSync(DIST_ASSETS))('build: word data is not in the initia
     const mainEntry = jsFiles.find((f) => f.startsWith('index-'));
     if (!mainEntry) throw new Error('No main entry chunk (index-*.js) found in dist/assets');
     const content = readFileSync(join(DIST_ASSETS, mainEntry), 'utf-8');
-    // "Krankenwagen" is the first word in the DE seed list — must live in a lazy chunk
-    expect(content).not.toContain('Krankenwagen');
+    // Sample words from every DE topic file — they must all live in a lazy chunk.
+    const deDir = join(__dirname, '../../src/content/words/de');
+    for (const f of readdirSync(deDir).filter((n) => n.endsWith('.json'))) {
+      const [first] = JSON.parse(readFileSync(join(deDir, f), 'utf-8')) as { word: string }[];
+      expect(content).not.toContain(`"${first.word}"`);
+    }
   });
 });

@@ -1,0 +1,557 @@
+[
+  {
+    "word": "Shirt",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "T-shirt",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jeans",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pants",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dress",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skirt",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jacket",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Coat",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sweater",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hoodie",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Socks",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shorts",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Suit",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Underwear",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pyjamas",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Uniform",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Costume",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Swimsuit",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tie",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vest",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bikini",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Raincoat",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blouse",
+    "hint": "clothing",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cardigan",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tracksuit",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shoe",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boot",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sandal",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Slipper",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sneaker",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flip-flop",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rain boot",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "High heels",
+    "hint": "footwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hat",
+    "hint": "headwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cap",
+    "hint": "headwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Helmet",
+    "hint": "headwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Crown",
+    "hint": "headwear",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Glasses",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sunglasses",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Scarf",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gloves",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Belt",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bag",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Backpack",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Umbrella",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Watch",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wallet",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Purse",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mask",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Button",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zipper",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wig",
+    "hint": "accessory",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ring",
+    "hint": "jewellery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Necklace",
+    "hint": "jewellery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Earring",
+    "hint": "jewellery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bracelet",
+    "hint": "jewellery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Diamond",
+    "hint": "jewellery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wedding ring",
+    "hint": "jewellery",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leggings",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Overalls",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tuxedo",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Poncho",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kimono",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bathrobe",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lab coat",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wetsuit",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Polo shirt",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tank top",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sweatshirt",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Parka",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nightgown",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cape",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gown",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wedding dress",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Turtleneck",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tights",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bra",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Boxer shorts",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blazer",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cloak",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jersey",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Leather jacket",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Down jacket",
+    "hint": "clothing",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cowboy boot",
+    "hint": "footwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shoelace",
+    "hint": "footwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Beanie",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Top hat",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cowboy hat",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Baseball cap",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Beret",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Turban",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Veil",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Headscarf",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Straw hat",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chef's hat",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bandana",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hard hat",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Swim cap",
+    "hint": "headwear",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Handbag",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bow tie",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Suspenders",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shawl",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Handkerchief",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Briefcase",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mittens",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Badge",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Collar",
+    "hint": "accessory",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pendant",
+    "hint": "jewellery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pearl",
+    "hint": "jewellery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Engagement ring",
+    "hint": "jewellery",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gemstone",
+    "hint": "jewellery",
+    "difficulty": "medium"
+  }
+]
