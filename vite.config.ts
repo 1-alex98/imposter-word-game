@@ -9,13 +9,23 @@ import type { Plugin } from 'vite';
 
 function buildVersion(): string {
   const parts: string[] = [];
-  const wordsDir = path.resolve(__dirname, 'src/content');
-  if (existsSync(wordsDir)) {
-    for (const f of readdirSync(wordsDir).sort()) {
-      parts.push(f);
-      parts.push(readFileSync(path.join(wordsDir, f), 'utf8'));
+  // Hash every file under src/content, recursively (word lists live in
+  // src/content/words/<lang>/<topic>.json) — any word change bumps the version.
+  const contentDir = path.resolve(__dirname, 'src/content');
+  const walk = (dir: string, rel: string): void => {
+    for (const entry of readdirSync(dir, { withFileTypes: true }).sort((a, b) =>
+      a.name < b.name ? -1 : a.name > b.name ? 1 : 0,
+    )) {
+      const full = path.join(dir, entry.name);
+      const relPath = rel ? `${rel}/${entry.name}` : entry.name;
+      if (entry.isDirectory()) walk(full, relPath);
+      else {
+        parts.push(relPath);
+        parts.push(readFileSync(full, 'utf8'));
+      }
     }
-  }
+  };
+  if (existsSync(contentDir)) walk(contentDir, '');
   const pkg = readFileSync(path.resolve(__dirname, 'package.json'), 'utf8');
   parts.push(pkg);
   return createHash('sha256').update(parts.join('\0')).digest('hex').slice(0, 12);
