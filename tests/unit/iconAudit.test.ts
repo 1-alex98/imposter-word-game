@@ -83,6 +83,7 @@ const REQUIRED_ACTIONS: ReadonlyArray<{
   { dataTest: 'pick-overflow-menu', action: 'overflow', icon: 'mdi-dots-vertical' },
   { dataTest: 'pick-new-game', action: 'new-game', icon: 'mdi-restart' },
   { dataTest: 'add-player', action: 'add-player', icon: 'mdi-plus' },
+  { dataTest: 'clear-names', action: 'clear-names', icon: 'mdi-account-multiple-remove' },
   { dataTest: 'generate', action: 'generate', icon: 'mdi-link-variant' },
   { dataTest: 'impressum-back', action: 'back', icon: 'mdi-arrow-left' },
   { dataTest: 'datenschutz-back', action: 'back', icon: 'mdi-arrow-left' },

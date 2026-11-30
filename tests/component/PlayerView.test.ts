@@ -288,4 +288,20 @@ describe('PlayerView', () => {
       spy.mockRestore();
     }
   });
+
+  it('new game remembers this game as the last setup (story 6.3)', async () => {
+    const wrapper = await mountWithPayload(urlPayload());
+    await wrapper.find('[data-test="pick-overflow-menu"]').trigger('click');
+    await flushPromises();
+    const item = document.body.querySelector<HTMLElement>('[data-test="pick-new-game"]');
+    item?.click();
+    await flushPromises();
+    const saved = JSON.parse(window.localStorage.getItem('imposter:lastSetup') ?? '{}');
+    expect(saved).toEqual({
+      names: TEST_NAMES,
+      lang: 'en',
+      difficulty: 'medium',
+      hintsEnabled: true,
+    });
+  });
 });

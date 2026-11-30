@@ -6,15 +6,28 @@ import { MAX_PLAYERS, MIN_PLAYERS, validateNames, type HostErrorCode } from '@/c
 import { encodeState, generateSeed, type Difficulty } from '@/core/state';
 import { useGameSession } from '@/composables/useGameSession';
 import { setLocale, type Locale } from '@/i18n';
+import { loadLastSetup, saveLastSetup } from '@/core/lastSetup';
 
 const { t, locale } = useI18n();
 const router = useRouter();
 const { reload, URL_PARAM } = useGameSession();
 
-const names = ref<string[]>(['', '', '', '']);
-const lang = ref<Locale>(locale.value as Locale);
-const difficulty = ref<Difficulty>('easy');
-const hintsEnabled = ref<boolean>(false);
+function emptyRows(): string[] {
+  return Array.from({ length: MIN_PLAYERS }, () => '');
+}
+
+// Pre-fill from the previous game (story 6.3): usually only one or two people
+// leave or join, nobody wants to type every name again.
+const last = loadLastSetup();
+const names = ref<string[]>(
+  last ? [...last.names, ...emptyRows()].slice(0, Math.max(MIN_PLAYERS, last.names.length)) : emptyRows(),
+);
+const lang = ref<Locale>(last?.lang ?? (locale.value as Locale));
+const difficulty = ref<Difficulty>(last?.difficulty ?? 'easy');
+const hintsEnabled = ref<boolean>(last?.hintsEnabled ?? false);
+if (last && last.lang !== locale.value) setLocale(last.lang);
+
+const hasAnyName = computed(() => names.value.some((n) => n.trim().length > 0));
 // Suppress validation chrome until the user actually attempts to start a game;
 // nothing should look "wrong" before they've done anything.
 const attempted = ref<boolean>(false);
@@ -39,6 +52,10 @@ function addRow() {
 function removeRow(i: number) {
   if (names.value.length > MIN_PLAYERS) names.value.splice(i, 1);
 }
+function clearNames() {
+  names.value = emptyRows();
+  attempted.value = false;
+}
 
 const validation = computed(() => validateNames(names.value));
 const canGenerate = computed(() => validation.value.valid);
@@ -54,6 +71,12 @@ function onGenerate() {
     return;
   }
   const trimmed = names.value.map((n) => n.trim()).filter((n) => n.length > 0);
+  saveLastSetup({
+    names: trimmed,
+    lang: lang.value,
+    difficulty: difficulty.value,
+    hintsEnabled: hintsEnabled.value,
+  });
   const seed = generateSeed();
   const payload = encodeState({
     version: __APP_VERSION__,
@@ -101,15 +124,28 @@ function onGenerate() {
                 @click="removeRow(i)"
               />
             </div>
-            <v-btn
-              v-if="names.length < 12"
-              variant="text"
-              prepend-icon="mdi-plus"
-              data-test="add-player"
-              @click="addRow"
-            >
-              {{ t('host.addPlayer') }}
-            </v-btn>
+            <div class="d-flex flex-wrap align-center">
+              <v-btn
+                v-if="names.length < 12"
+                variant="text"
+                prepend-icon="mdi-plus"
+                data-test="add-player"
+                @click="addRow"
+              >
+                {{ t('host.addPlayer') }}
+              </v-btn>
+              <v-spacer />
+              <v-btn
+                v-if="hasAnyName"
+                variant="text"
+                color="secondary"
+                prepend-icon="mdi-account-multiple-remove"
+                data-test="clear-names"
+                @click="clearNames"
+              >
+                {{ t('host.clearNames') }}
+              </v-btn>
+            </div>
             <div
               v-if="attempted && validation.formError"
               class="text-error mt-2"
