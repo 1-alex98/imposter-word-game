@@ -382,7 +382,7 @@
   {
     "word": "Sushi",
     "hint": "Essen",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Raclette",
@@ -406,11 +406,6 @@
   },
   {
     "word": "Falafel",
-    "hint": "Essen",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Kebab",
     "hint": "Essen",
     "difficulty": "medium"
   },
@@ -507,7 +502,7 @@
   {
     "word": "Hotdog",
     "hint": "Essen",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Wrap",
@@ -587,7 +582,7 @@
   {
     "word": "Wodka",
     "hint": "Getränk",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Espresso",
@@ -646,11 +641,6 @@
   },
   {
     "word": "Apfelstrudel",
-    "hint": "Süßes",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Krapfen",
     "hint": "Süßes",
     "difficulty": "medium"
   },

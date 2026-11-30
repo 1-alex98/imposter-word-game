@@ -97,7 +97,7 @@
   {
     "word": "Vest",
     "hint": "clothing",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Bikini",
@@ -420,11 +420,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Wellington boot",
-    "hint": "footwear",
-    "difficulty": "medium"
-  },
-  {
     "word": "Shoelace",
     "hint": "footwear",
     "difficulty": "medium"
@@ -521,11 +516,6 @@
   },
   {
     "word": "Briefcase",
-    "hint": "accessory",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Fanny pack",
     "hint": "accessory",
     "difficulty": "medium"
   },

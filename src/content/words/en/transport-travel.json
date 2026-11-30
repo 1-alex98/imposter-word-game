@@ -415,7 +415,7 @@
     "difficulty": "medium"
   },
   {
-    "word": "Rear mirror",
+    "word": "Rear-view mirror",
     "hint": "car part",
     "difficulty": "medium"
   },
@@ -435,11 +435,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Crosswalk",
-    "hint": "traffic",
-    "difficulty": "medium"
-  },
-  {
     "word": "Speeding ticket",
     "hint": "traffic",
     "difficulty": "medium"
@@ -447,11 +442,6 @@
   {
     "word": "Car crash",
     "hint": "traffic",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Traffic cop",
-    "hint": "person",
     "difficulty": "medium"
   },
   {

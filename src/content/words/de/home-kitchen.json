@@ -191,7 +191,7 @@
   },
   {
     "word": "Wohnung",
-    "hint": "Wohnung",
+    "hint": "Zuhause",
     "difficulty": "easy"
   },
   {
@@ -232,17 +232,17 @@
   {
     "word": "Vorhang",
     "hint": "Wohnung",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Heizung",
     "hint": "Wohnung",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Steckdose",
     "hint": "Wohnung",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Treppenhaus",
@@ -402,7 +402,7 @@
   {
     "word": "Geschirrspüler",
     "hint": "Haushalt",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Wärmflasche",

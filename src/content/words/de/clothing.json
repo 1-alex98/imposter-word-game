@@ -21,7 +21,7 @@
   },
   {
     "word": "Kleid",
-    "hint": "Kleidung",
+    "hint": "Mode",
     "difficulty": "easy"
   },
   {
@@ -195,11 +195,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Büstenhalter",
-    "hint": "Kleidung",
-    "difficulty": "medium"
-  },
-  {
     "word": "Boxershorts",
     "hint": "Kleidung",
     "difficulty": "medium"
@@ -216,7 +211,7 @@
   },
   {
     "word": "Schuh",
-    "hint": "Schuhe",
+    "hint": "Mode",
     "difficulty": "easy"
   },
   {
@@ -238,11 +233,6 @@
     "word": "Pantoffel",
     "hint": "Schuhe",
     "difficulty": "easy"
-  },
-  {
-    "word": "Hausschuh",
-    "hint": "Schuhe",
-    "difficulty": "medium"
   },
   {
     "word": "Gummistiefel",
@@ -390,11 +380,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Goldkette",
-    "hint": "Schmuck",
-    "difficulty": "medium"
-  },
-  {
     "word": "Piercing",
     "hint": "Schmuck",
     "difficulty": "medium"
@@ -402,11 +387,6 @@
   {
     "word": "Ehering",
     "hint": "Schmuck",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Wollpullover",
-    "hint": "Kleidung",
     "difficulty": "medium"
   },
   {
@@ -448,21 +428,6 @@
     "word": "Wollmütze",
     "hint": "Accessoire",
     "difficulty": "medium"
-  },
-  {
-    "word": "Goldring",
-    "hint": "Schmuck",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Silberkette",
-    "hint": "Schmuck",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Perlenkette",
-    "hint": "Schmuck",
-    "difficulty": "easy"
   },
   {
     "word": "Bademantel",

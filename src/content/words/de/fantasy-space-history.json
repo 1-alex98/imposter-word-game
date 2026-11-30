@@ -1,5 +1,10 @@
 [
   {
+    "word": "Drache",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
     "word": "Hexe",
     "hint": "Märchen",
     "difficulty": "easy"
@@ -155,16 +160,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Hobbit",
-    "hint": "Märchen",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Minotaurus",
-    "hint": "Märchen",
-    "difficulty": "medium"
-  },
-  {
     "word": "Geist",
     "hint": "Fantasy",
     "difficulty": "easy"
@@ -235,16 +230,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Golem",
-    "hint": "Fantasy",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Kraken",
-    "hint": "Fantasy",
-    "difficulty": "medium"
-  },
-  {
     "word": "Atlantis",
     "hint": "Fantasy",
     "difficulty": "medium"
@@ -261,7 +246,7 @@
   },
   {
     "word": "Weltraum",
-    "hint": "Weltraum",
+    "hint": "Wissenschaft",
     "difficulty": "easy"
   },
   {
@@ -365,11 +350,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Kosmonaut",
-    "hint": "Weltraum",
-    "difficulty": "medium"
-  },
-  {
     "word": "Neptun",
     "hint": "Weltraum",
     "difficulty": "medium"
@@ -381,11 +361,6 @@
   },
   {
     "word": "Pluto",
-    "hint": "Weltraum",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Weltall",
     "hint": "Weltraum",
     "difficulty": "medium"
   },
@@ -580,16 +555,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Akropolis",
-    "hint": "Geschichte",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Parthenon",
-    "hint": "Geschichte",
-    "difficulty": "medium"
-  },
-  {
     "word": "Neandertaler",
     "hint": "Geschichte",
     "difficulty": "medium"
@@ -611,11 +576,6 @@
   },
   {
     "word": "Ninja",
-    "hint": "Geschichte",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Shogun",
     "hint": "Geschichte",
     "difficulty": "medium"
   }

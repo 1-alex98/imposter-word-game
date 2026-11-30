@@ -300,11 +300,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Smartphone",
-    "hint": "Gerät",
-    "difficulty": "medium"
-  },
-  {
     "word": "Smartwatch",
     "hint": "Gerät",
     "difficulty": "medium"
@@ -346,11 +341,6 @@
   },
   {
     "word": "Drohne",
-    "hint": "Gerät",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Navigationsgerät",
     "hint": "Gerät",
     "difficulty": "medium"
   },
@@ -430,11 +420,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Transformator",
-    "hint": "Technik",
-    "difficulty": "medium"
-  },
-  {
     "word": "Sicherung",
     "hint": "Technik",
     "difficulty": "medium"
@@ -452,11 +437,6 @@
   {
     "word": "Ladegerät",
     "hint": "Gerät",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Maschine",
-    "hint": "Technik",
     "difficulty": "medium"
   },
   {
@@ -540,16 +520,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Klebstoff",
-    "hint": "Werkzeug",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Flaschenzug",
-    "hint": "Werkzeug",
-    "difficulty": "medium"
-  },
-  {
     "word": "Wagenheber",
     "hint": "Werkzeug",
     "difficulty": "medium"
@@ -576,11 +546,6 @@
   },
   {
     "word": "Bronze",
-    "hint": "Material",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Kunststoff",
     "hint": "Material",
     "difficulty": "medium"
   },

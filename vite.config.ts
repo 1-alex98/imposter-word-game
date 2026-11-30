@@ -19,7 +19,9 @@ function buildVersion(): string {
       const full = path.join(dir, entry.name);
       const relPath = rel ? `${rel}/${entry.name}` : entry.name;
       if (entry.isDirectory()) walk(full, relPath);
-      else {
+      // Docs (e.g. words/README.md) don't affect gameplay — editing them must
+      // not end games in progress via a version mismatch.
+      else if (!entry.name.endsWith('.md')) {
         parts.push(relPath);
         parts.push(readFileSync(full, 'utf8'));
       }

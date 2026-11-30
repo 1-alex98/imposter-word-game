@@ -525,11 +525,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Kreuzfahrt",
-    "hint": "Reise",
-    "difficulty": "medium"
-  },
-  {
     "word": "Zelt",
     "hint": "Reise",
     "difficulty": "easy"
@@ -566,11 +561,6 @@
   },
   {
     "word": "Städtereise",
-    "hint": "Reise",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Wanderung",
     "hint": "Reise",
     "difficulty": "medium"
   },

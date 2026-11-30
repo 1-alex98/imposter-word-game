@@ -190,11 +190,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Memory",
-    "hint": "Spiel",
-    "difficulty": "easy"
-  },
-  {
     "word": "Domino",
     "hint": "Spiel",
     "difficulty": "easy"
@@ -265,11 +260,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Mensch ärgere dich nicht",
-    "hint": "Spiel",
-    "difficulty": "easy"
-  },
-  {
     "word": "Puppe",
     "hint": "Spielzeug",
     "difficulty": "easy"
@@ -285,7 +275,7 @@
     "difficulty": "medium"
   },
   {
-    "word": "Drache",
+    "word": "Papierdrachen",
     "hint": "Spielzeug",
     "difficulty": "easy"
   },
@@ -645,17 +635,7 @@
     "difficulty": "medium"
   },
   {
-    "word": "Bridge",
-    "hint": "Spiel",
-    "difficulty": "medium"
-  },
-  {
     "word": "Roulette",
-    "hint": "Spiel",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Activity",
     "hint": "Spiel",
     "difficulty": "medium"
   },
@@ -756,11 +736,6 @@
   },
   {
     "word": "Kletterseil",
-    "hint": "Sportgerät",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Springseil",
     "hint": "Sportgerät",
     "difficulty": "medium"
   },

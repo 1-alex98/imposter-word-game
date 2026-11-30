@@ -110,16 +110,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Überschwemmung",
-    "hint": "Wetter",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Hochwasser",
-    "hint": "Wetter",
-    "difficulty": "medium"
-  },
-  {
     "word": "Tau",
     "hint": "Wetter",
     "difficulty": "medium"
@@ -191,7 +181,7 @@
   },
   {
     "word": "Himmel",
-    "hint": "Himmel",
+    "hint": "Natur",
     "difficulty": "easy"
   },
   {
@@ -430,11 +420,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Ozean",
-    "hint": "Landschaft",
-    "difficulty": "medium"
-  },
-  {
     "word": "Waldrand",
     "hint": "Landschaft",
     "difficulty": "medium"
@@ -501,11 +486,6 @@
   },
   {
     "word": "Steilküste",
-    "hint": "Landschaft",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Archipel",
     "hint": "Landschaft",
     "difficulty": "medium"
   },
@@ -841,11 +821,6 @@
   },
   {
     "word": "Edelstein",
-    "hint": "Natur",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Gezeiten",
     "hint": "Natur",
     "difficulty": "medium"
   }

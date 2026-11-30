@@ -237,7 +237,7 @@
   {
     "word": "Barber",
     "hint": "job",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Gardener",
@@ -247,7 +247,7 @@
   {
     "word": "Postman",
     "hint": "job",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Photographer",
@@ -292,7 +292,7 @@
   {
     "word": "Hairdresser",
     "hint": "job",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Tour guide",

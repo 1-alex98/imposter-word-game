@@ -280,11 +280,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Panther",
-    "hint": "wild animal",
-    "difficulty": "medium"
-  },
-  {
     "word": "Reindeer",
     "hint": "wild animal",
     "difficulty": "medium"
@@ -326,7 +321,7 @@
   },
   {
     "word": "Bird",
-    "hint": "bird",
+    "hint": "animal",
     "difficulty": "easy"
   },
   {
@@ -496,7 +491,7 @@
   },
   {
     "word": "Spider",
-    "hint": "insect",
+    "hint": "small animal",
     "difficulty": "easy"
   },
   {
@@ -516,12 +511,12 @@
   },
   {
     "word": "Worm",
-    "hint": "insect",
+    "hint": "small animal",
     "difficulty": "easy"
   },
   {
     "word": "Snail",
-    "hint": "insect",
+    "hint": "small animal",
     "difficulty": "easy"
   },
   {
@@ -561,7 +556,7 @@
   },
   {
     "word": "Scorpion",
-    "hint": "insect",
+    "hint": "small animal",
     "difficulty": "medium"
   },
   {
@@ -576,7 +571,7 @@
   },
   {
     "word": "Slug",
-    "hint": "insect",
+    "hint": "small animal",
     "difficulty": "medium"
   },
   {
@@ -586,12 +581,12 @@
   },
   {
     "word": "Frog",
-    "hint": "reptile",
+    "hint": "amphibian",
     "difficulty": "easy"
   },
   {
     "word": "Toad",
-    "hint": "reptile",
+    "hint": "amphibian",
     "difficulty": "medium"
   },
   {
@@ -602,6 +597,6 @@
   {
     "word": "Dinosaur",
     "hint": "reptile",
-    "difficulty": "medium"
+    "difficulty": "easy"
   }
 ]

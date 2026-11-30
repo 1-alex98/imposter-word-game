@@ -42,7 +42,7 @@
   {
     "word": "Bookshop",
     "hint": "shop",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Pub",
@@ -87,7 +87,7 @@
   {
     "word": "Cemetery",
     "hint": "public place",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Square",
@@ -112,7 +112,7 @@
   {
     "word": "Courthouse",
     "hint": "public place",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Gym",
@@ -205,11 +205,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Art gallery",
-    "hint": "public place",
-    "difficulty": "medium"
-  },
-  {
     "word": "Aquarium",
     "hint": "public place",
     "difficulty": "easy"
@@ -221,7 +216,7 @@
   },
   {
     "word": "Building",
-    "hint": "building",
+    "hint": "city",
     "difficulty": "easy"
   },
   {
@@ -312,7 +307,7 @@
   {
     "word": "Cottage",
     "hint": "building",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Villa",
@@ -337,7 +332,7 @@
   {
     "word": "Shed",
     "hint": "building",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Stable",
@@ -447,11 +442,6 @@
   {
     "word": "Chapel",
     "hint": "building",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Town square",
-    "hint": "public place",
     "difficulty": "medium"
   },
   {

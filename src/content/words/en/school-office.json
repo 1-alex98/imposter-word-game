@@ -42,7 +42,7 @@
   {
     "word": "Blackboard",
     "hint": "school",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Chalk",
@@ -246,7 +246,7 @@
   },
   {
     "word": "Office",
-    "hint": "office",
+    "hint": "work",
     "difficulty": "easy"
   },
   {
@@ -267,16 +267,6 @@
   {
     "word": "Business card",
     "hint": "office",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Post-it",
-    "hint": "stationery",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Sticky note",
-    "hint": "stationery",
     "difficulty": "medium"
   },
   {

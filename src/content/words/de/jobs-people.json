@@ -350,11 +350,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Schreiner",
-    "hint": "Beruf",
-    "difficulty": "medium"
-  },
-  {
     "word": "Klempner",
     "hint": "Beruf",
     "difficulty": "easy"
@@ -447,7 +442,7 @@
   {
     "word": "Tänzer",
     "hint": "Beruf",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Dirigent",
@@ -621,11 +616,6 @@
   },
   {
     "word": "Verwandter",
-    "hint": "Person",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Nachbarin",
     "hint": "Person",
     "difficulty": "medium"
   },

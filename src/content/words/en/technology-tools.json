@@ -47,7 +47,7 @@
   {
     "word": "Socket",
     "hint": "electronics",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Flashlight",
@@ -132,7 +132,7 @@
   {
     "word": "Rake",
     "hint": "tool",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Axe",
@@ -162,7 +162,7 @@
   {
     "word": "Concrete",
     "hint": "material",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Steel",
@@ -211,11 +211,6 @@
   },
   {
     "word": "Software",
-    "hint": "computer",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Server",
     "hint": "computer",
     "difficulty": "medium"
   },
@@ -275,11 +270,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Forklift",
-    "hint": "machine",
-    "difficulty": "medium"
-  },
-  {
     "word": "Scanner",
     "hint": "device",
     "difficulty": "medium"
@@ -315,11 +305,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Cement",
-    "hint": "material",
-    "difficulty": "medium"
-  },
-  {
     "word": "Aluminium",
     "hint": "material",
     "difficulty": "medium"
@@ -340,18 +325,8 @@
     "difficulty": "medium"
   },
   {
-    "word": "Circuit",
-    "hint": "electronics",
-    "difficulty": "medium"
-  },
-  {
     "word": "Antenna",
     "hint": "device",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Gear",
-    "hint": "machine",
     "difficulty": "medium"
   },
   {

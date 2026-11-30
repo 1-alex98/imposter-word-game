@@ -380,11 +380,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Hochschule",
-    "hint": "Gebäude",
-    "difficulty": "medium"
-  },
-  {
     "word": "Gericht",
     "hint": "Gebäude",
     "difficulty": "medium"
@@ -437,7 +432,7 @@
   {
     "word": "Disco",
     "hint": "Gebäude",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Sauna",

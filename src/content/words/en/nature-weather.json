@@ -57,7 +57,7 @@
   {
     "word": "Hail",
     "hint": "weather",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Puddle",
@@ -86,7 +86,7 @@
   },
   {
     "word": "Sky",
-    "hint": "sky",
+    "hint": "nature",
     "difficulty": "easy"
   },
   {
@@ -187,7 +187,7 @@
   {
     "word": "Meadow",
     "hint": "landscape",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Rock",
@@ -217,7 +217,7 @@
   {
     "word": "Stream",
     "hint": "landscape",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Coast",
@@ -232,7 +232,7 @@
   {
     "word": "Cliff",
     "hint": "landscape",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Mud",
@@ -321,7 +321,7 @@
   },
   {
     "word": "Plant",
-    "hint": "plant",
+    "hint": "nature",
     "difficulty": "easy"
   },
   {
@@ -332,12 +332,12 @@
   {
     "word": "Moss",
     "hint": "plant",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Pine",
     "hint": "plant",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Tornado",
@@ -376,11 +376,6 @@
   },
   {
     "word": "Breeze",
-    "hint": "weather",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Mist",
     "hint": "weather",
     "difficulty": "medium"
   },
@@ -445,17 +440,7 @@
     "difficulty": "medium"
   },
   {
-    "word": "Plain",
-    "hint": "landscape",
-    "difficulty": "medium"
-  },
-  {
     "word": "Peak",
-    "hint": "landscape",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Summit",
     "hint": "landscape",
     "difficulty": "medium"
   },
@@ -471,11 +456,6 @@
   },
   {
     "word": "Geyser",
-    "hint": "landscape",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Spring",
     "hint": "landscape",
     "difficulty": "medium"
   },

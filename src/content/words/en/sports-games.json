@@ -170,11 +170,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Ice hockey",
-    "hint": "sport",
-    "difficulty": "medium"
-  },
-  {
     "word": "Stadium",
     "hint": "sport",
     "difficulty": "easy"
@@ -270,11 +265,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Scrabble",
-    "hint": "game",
-    "difficulty": "medium"
-  },
-  {
     "word": "Roulette",
     "hint": "game",
     "difficulty": "medium"
@@ -291,11 +281,6 @@
   },
   {
     "word": "Arcade",
-    "hint": "game",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Rubik's cube",
     "hint": "game",
     "difficulty": "medium"
   },
@@ -357,7 +342,7 @@
   {
     "word": "Rocking horse",
     "hint": "toy",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Skipping rope",
@@ -380,11 +365,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Dancing",
-    "hint": "hobby",
-    "difficulty": "easy"
-  },
-  {
     "word": "Painting",
     "hint": "hobby",
     "difficulty": "easy"
@@ -397,7 +377,7 @@
   {
     "word": "Knitting",
     "hint": "hobby",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Photography",

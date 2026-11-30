@@ -420,11 +420,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Fischotter",
-    "hint": "Wildtier",
-    "difficulty": "medium"
-  },
-  {
     "word": "Streifenhörnchen",
     "hint": "Wildtier",
     "difficulty": "medium"
@@ -595,11 +590,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Seehund",
-    "hint": "Meerestier",
-    "difficulty": "medium"
-  },
-  {
     "word": "Tintenfisch",
     "hint": "Meerestier",
     "difficulty": "easy"
@@ -686,7 +676,7 @@
   },
   {
     "word": "Schnecke",
-    "hint": "Kriechtier",
+    "hint": "Krabbeltier",
     "difficulty": "medium"
   },
   {
@@ -751,12 +741,12 @@
   },
   {
     "word": "Raupe",
-    "hint": "Kriechtier",
+    "hint": "Krabbeltier",
     "difficulty": "easy"
   },
   {
     "word": "Wurm",
-    "hint": "Kriechtier",
+    "hint": "Krabbeltier",
     "difficulty": "easy"
   },
   {

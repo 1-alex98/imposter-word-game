@@ -190,11 +190,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Lehrbuch",
-    "hint": "Schule",
-    "difficulty": "medium"
-  },
-  {
     "word": "Whiteboard",
     "hint": "Schule",
     "difficulty": "medium"
@@ -290,11 +285,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Aktenordner",
-    "hint": "Schreibzeug",
-    "difficulty": "medium"
-  },
-  {
     "word": "Lesezeichen",
     "hint": "Schreibzeug",
     "difficulty": "medium"
@@ -306,7 +296,7 @@
   },
   {
     "word": "Büro",
-    "hint": "Büro",
+    "hint": "Arbeit",
     "difficulty": "easy"
   },
   {
@@ -400,16 +390,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Sitzung",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Meeting",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
     "word": "Praktikum",
     "hint": "Büro",
     "difficulty": "medium"
@@ -420,37 +400,12 @@
     "difficulty": "medium"
   },
   {
-    "word": "Protokoll",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Tagesordnung",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
     "word": "Präsentation",
     "hint": "Büro",
     "difficulty": "medium"
   },
   {
     "word": "Betriebsfeier",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Mitarbeiter",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Abteilung",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Gleitzeit",
     "hint": "Büro",
     "difficulty": "medium"
   },
@@ -481,16 +436,6 @@
   },
   {
     "word": "Poststelle",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Zeiterfassung",
-    "hint": "Büro",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Gehaltsabrechnung",
     "hint": "Büro",
     "difficulty": "medium"
   },

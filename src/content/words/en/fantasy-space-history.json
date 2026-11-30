@@ -27,7 +27,7 @@
   {
     "word": "Dwarf",
     "hint": "fantasy creature",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Vampire",
@@ -122,7 +122,7 @@
   {
     "word": "Spell",
     "hint": "fairy tale",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Potion",
@@ -206,7 +206,7 @@
   },
   {
     "word": "Space",
-    "hint": "space",
+    "hint": "science",
     "difficulty": "easy"
   },
   {
@@ -217,7 +217,7 @@
   {
     "word": "Galaxy",
     "hint": "space",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Rocket",
@@ -257,7 +257,7 @@
   {
     "word": "Black hole",
     "hint": "space",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Space station",
@@ -296,11 +296,6 @@
   },
   {
     "word": "Orbit",
-    "hint": "space",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Constellation",
     "hint": "space",
     "difficulty": "medium"
   },
@@ -405,19 +400,14 @@
     "difficulty": "medium"
   },
   {
-    "word": "Chariot",
+    "word": "Stone Age",
     "hint": "history",
     "difficulty": "medium"
   },
   {
-    "word": "Stone Age",
-    "hint": "history",
-    "difficulty": "easy"
-  },
-  {
     "word": "Middle Ages",
     "hint": "history",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Ancient Rome",
@@ -462,16 +452,6 @@
   {
     "word": "Cave painting",
     "hint": "history",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Trojan horse",
-    "hint": "history",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Atlantis",
-    "hint": "fairy tale",
     "difficulty": "medium"
   }
 ]

@@ -27,7 +27,7 @@
   {
     "word": "Attic",
     "hint": "room",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Basement",
@@ -377,7 +377,7 @@
   {
     "word": "Tray",
     "hint": "kitchen",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Jar",
@@ -452,7 +452,7 @@
   {
     "word": "Umbrella stand",
     "hint": "household item",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Drawer",
@@ -460,17 +460,7 @@
     "difficulty": "easy"
   },
   {
-    "word": "Closet",
-    "hint": "furniture",
-    "difficulty": "easy"
-  },
-  {
     "word": "Dining room",
-    "hint": "room",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Cellar",
     "hint": "room",
     "difficulty": "medium"
   },
@@ -625,11 +615,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Frying pan",
-    "hint": "kitchen",
-    "difficulty": "medium"
-  },
-  {
     "word": "Saucepan",
     "hint": "kitchen",
     "difficulty": "medium"
@@ -646,11 +631,6 @@
   },
   {
     "word": "Wine glass",
-    "hint": "kitchen",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Oven mitt",
     "hint": "kitchen",
     "difficulty": "medium"
   },

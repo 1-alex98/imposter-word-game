@@ -95,16 +95,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Totensonntag",
-    "hint": "Feiertag",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Fronleichnam",
-    "hint": "Feiertag",
-    "difficulty": "medium"
-  },
-  {
     "word": "Walpurgisnacht",
     "hint": "Feiertag",
     "difficulty": "medium"
@@ -291,12 +281,7 @@
   },
   {
     "word": "Feier",
-    "hint": "Feier",
-    "difficulty": "easy"
-  },
-  {
-    "word": "Fest",
-    "hint": "Feier",
+    "hint": "Anlass",
     "difficulty": "easy"
   },
   {
@@ -397,7 +382,7 @@
   {
     "word": "Konzert",
     "hint": "Veranstaltung",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "word": "Festival",
@@ -426,16 +411,6 @@
   },
   {
     "word": "Gartenparty",
-    "hint": "Veranstaltung",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Hochzeitsfeier",
-    "hint": "Veranstaltung",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Trauung",
     "hint": "Veranstaltung",
     "difficulty": "medium"
   },
@@ -526,26 +501,6 @@
   },
   {
     "word": "Brückentag",
-    "hint": "Zeit",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Osterferien",
-    "hint": "Zeit",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Herbstferien",
-    "hint": "Zeit",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Weihnachtsferien",
-    "hint": "Zeit",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Pfingstferien",
     "hint": "Zeit",
     "difficulty": "medium"
   },

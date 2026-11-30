@@ -42,12 +42,12 @@
   {
     "word": "Harfe",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Akkordeon",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Blockflöte",
@@ -77,7 +77,7 @@
   {
     "word": "Noten",
     "hint": "Musik",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Melodie",
@@ -87,7 +87,7 @@
   {
     "word": "Rhythmus",
     "hint": "Musik",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Album",
@@ -106,7 +106,7 @@
   },
   {
     "word": "Film",
-    "hint": "Film/TV",
+    "hint": "Unterhaltung",
     "difficulty": "easy"
   },
   {
@@ -160,11 +160,6 @@
     "difficulty": "easy"
   },
   {
-    "word": "Fotografie",
-    "hint": "Kunst",
-    "difficulty": "easy"
-  },
-  {
     "word": "Tattoo",
     "hint": "Kunst",
     "difficulty": "easy"
@@ -186,7 +181,7 @@
   },
   {
     "word": "Buch",
-    "hint": "Buch/Medien",
+    "hint": "Medien",
     "difficulty": "easy"
   },
   {
@@ -227,12 +222,12 @@
   {
     "word": "Tuba",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Posaune",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Triangel",
@@ -262,7 +257,7 @@
   {
     "word": "Klarinette",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Orgel",
@@ -277,22 +272,22 @@
   {
     "word": "Banjo",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Ukulele",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Kontrabass",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Querflöte",
     "hint": "Instrument",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Oper",
@@ -352,7 +347,7 @@
   {
     "word": "Drehbuch",
     "hint": "Film/TV",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Regisseur",
@@ -397,7 +392,7 @@
   {
     "word": "Sitcom",
     "hint": "Film/TV",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Talkshow",
@@ -442,7 +437,7 @@
   {
     "word": "Aquarell",
     "hint": "Kunst",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Karikatur",
@@ -490,16 +485,6 @@
     "difficulty": "medium"
   },
   {
-    "word": "Mona",
-    "hint": "Kunst",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Lisa",
-    "hint": "Kunst",
-    "difficulty": "medium"
-  },
-  {
     "word": "Skizze",
     "hint": "Kunst",
     "difficulty": "medium"
@@ -522,7 +507,7 @@
   {
     "word": "Lexikon",
     "hint": "Buch/Medien",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Atlas",
@@ -552,7 +537,7 @@
   {
     "word": "Kapitel",
     "hint": "Buch/Medien",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Klappentext",

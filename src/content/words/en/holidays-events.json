@@ -112,7 +112,7 @@
   {
     "word": "Thanksgiving",
     "hint": "holiday",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "word": "Mother's Day",
@@ -136,11 +136,6 @@
   },
   {
     "word": "Ramadan",
-    "hint": "holiday",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Hanukkah",
     "hint": "holiday",
     "difficulty": "medium"
   },
@@ -175,17 +170,7 @@
     "difficulty": "easy"
   },
   {
-    "word": "Bank holiday",
-    "hint": "holiday",
-    "difficulty": "medium"
-  },
-  {
     "word": "Public holiday",
-    "hint": "holiday",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Diwali",
     "hint": "holiday",
     "difficulty": "medium"
   },
@@ -206,16 +191,6 @@
   },
   {
     "word": "April Fools' Day",
-    "hint": "holiday",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Earth Day",
-    "hint": "holiday",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Mardi Gras",
     "hint": "holiday",
     "difficulty": "medium"
   },
@@ -451,11 +426,6 @@
   },
   {
     "word": "Time zone",
-    "hint": "time",
-    "difficulty": "medium"
-  },
-  {
-    "word": "Daylight saving time",
     "hint": "time",
     "difficulty": "medium"
   }
