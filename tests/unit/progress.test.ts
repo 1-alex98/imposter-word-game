@@ -68,16 +68,17 @@ describe('progress store', () => {
 });
 
 describe('resolveRound', () => {
-  it('takes the higher of URL and stored round', () => {
+  it('prefers the stored round, falls back to the URL, then 1', () => {
     expect(resolveRound(null, null)).toBe(1);
     expect(resolveRound(4, null)).toBe(4);
     expect(resolveRound(null, 5)).toBe(5);
+    expect(resolveRound(7, 5)).toBe(5); // stale tab URL must not win
     expect(resolveRound(2, 5)).toBe(5);
-    expect(resolveRound(7, 5)).toBe(7);
   });
 
   it('ignores invalid values', () => {
     expect(resolveRound(0, -3)).toBe(1);
     expect(resolveRound(Number.NaN, 2.5)).toBe(1);
+    expect(resolveRound(3, 0)).toBe(3);
   });
 });

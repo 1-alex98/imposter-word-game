@@ -617,15 +617,16 @@ Leaving the browser (e.g. to WhatsApp) and coming back sometimes asks the player
 **Acceptance criteria:**
 
 - Progress (`name`, `round`, `roundStartedAt`) is stored per game in `localStorage`, keyed by the game's `seed` (no permission prompt, strictly necessary storage — no consent banner needed). The Datenschutz page says so.
-- Reload, a new tab, or re-scanning the same game's QR restores name + round. Round on boot = `max(URL ?r, stored round)`.
+- Reload, a new tab, or re-scanning the same game's QR restores name + round. Round on boot = stored round if present, else URL `?r`, else 1 (the URL can be stale; storage is the source of truth on this device).
 - Opening a different game (different seed) starts fresh: name pick, round 1.
-- *Change name* and *New game* clear the stored progress for that game.
+- *New game* clears the stored progress for that game; *Change name* clears only the name (the round stays).
+- Other open tabs of the same game adopt newer stored progress (on becoming visible / `storage` event), so going back a round sticks across tabs.
 - Entries older than 3 days are pruned on boot.
 - Storage that throws (Safari "Block all cookies", private modes, quota) never crashes the app — it degrades to URL-only behaviour.
 
 **Tests:**
 
-- *Unit (Vitest):* progress store round-trip, pruning, max(URL, stored) rule, throwing storage is tolerated.
+- *Unit (Vitest):* progress store round-trip, pruning, stored-over-URL round rule, throwing storage is tolerated.
 - *Component:* booting with stored progress skips the name pick and shows the stored round; a different seed does not.
 - *E2E (Playwright):* pick name, advance to round 3, open the original link (no `?r`) in a new tab of the same context → name kept, round 3 badge.
 

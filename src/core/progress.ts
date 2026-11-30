@@ -59,15 +59,17 @@ export function pruneProgress(now: number): void {
 }
 
 /**
- * Round to resume at: the higher of the URL's `?r` and the stored round.
+ * Round to resume at: the stored round if this device has one, else the URL's
+ * `?r`, else 1.
  *
- * The URL may be stale (the original QR link has no `?r`; some browsers
- * restore a tab with an older URL) and storage may be empty (other device,
- * blocked storage). Taking the max never sends a player backwards by accident;
- * deliberately going back via the round picker updates both, so it sticks.
+ * Storage is the source of truth because the URL can be stale: the original
+ * QR link has no `?r`, and a tab the browser restores in the background still
+ * carries whatever round it had when another tab of the same game moved on
+ * (forwards *or* back via the round picker). The URL only matters where there
+ * is no stored progress — another device, or blocked storage.
  */
 export function resolveRound(urlRound: number | null, storedRound: number | null): number {
-  const a = isPositiveInt(urlRound) ? urlRound : 1;
-  const b = isPositiveInt(storedRound) ? storedRound : 1;
-  return Math.max(a, b);
+  if (isPositiveInt(storedRound)) return storedRound;
+  if (isPositiveInt(urlRound)) return urlRound;
+  return 1;
 }
