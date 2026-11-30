@@ -22,5 +22,8 @@ export default defineConfig({
       },
     },
     css: true,
+    // Component tests mount full Vuetify and take 1–3 s locally; CI runners are
+    // ~2x slower, so the 5 s default timed out (deploy run after PR #5).
+    testTimeout: 20_000,
   },
 });
