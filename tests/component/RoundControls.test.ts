@@ -55,6 +55,7 @@ async function reachPlayStage(wrapper: Awaited<ReturnType<typeof mountPlayer>>) 
 describe('standalone next-round button', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();
@@ -110,6 +111,7 @@ describe('standalone next-round button', () => {
 describe('round jumping via the round picker', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();

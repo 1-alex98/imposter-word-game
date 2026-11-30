@@ -55,6 +55,26 @@ for (const vp of VIEWPORTS) {
       await assertNoVerticalScroll(page, `host-setup ${vp.name}`);
     });
 
+    test('host setup pre-filled from the last game fits without scrolling (story 6.3)', async ({
+      page,
+    }) => {
+      await page.goto('/');
+      await page.evaluate(() =>
+        localStorage.setItem(
+          'imposter:lastSetup',
+          JSON.stringify({
+            names: ['Anna', 'Björn', 'Carl', 'Dora'],
+            lang: 'de',
+            difficulty: 'easy',
+            hintsEnabled: false,
+          }),
+        ),
+      );
+      await page.reload();
+      await expect(page.getByTestId('clear-names')).toBeVisible();
+      await assertNoVerticalScroll(page, `host-setup-prefilled ${vp.name}`);
+    });
+
     test('name pick fits without scrolling (4 names)', async ({ page }) => {
       await page.goto('/');
       await fillNames(page, ['Anna', 'BjÃ¶rn', 'Carl', 'Dora']);

@@ -8,6 +8,7 @@ import { loadWords } from '@/content/loadWords';
 import { filterByDifficulty } from '@/core/words';
 import type { WordEntry } from '@/content/types';
 import ShareControls from '@/components/ShareControls.vue';
+import { saveLastSetupFromState } from '@/core/lastSetup';
 import RoundTransition from '@/components/RoundTransition.vue';
 
 type Stage = 'pre-reveal' | 'reveal' | 'play' | 'imposter-revealed';
@@ -76,7 +77,9 @@ const shareUrl = computed(() =>
 );
 
 const role = computed(() => {
-  if (!state.value || playerIndex.value < 0) return null;
+  // A restored name (story 6.1) means we can render in-game before the word
+  // list has loaded — no role until there are words to pick from.
+  if (!state.value || playerIndex.value < 0 || words.value.length === 0) return null;
   return roleFor({
     playerIndex: playerIndex.value,
     seed: state.value.seed,
@@ -174,6 +177,9 @@ function onTransitionDone() {
 
 function newGame() {
   cancelTimer();
+  // Pre-fill the next game with this one's names + settings (story 6.3) —
+  // also when this device only joined the game rather than hosting it.
+  if (state.value) saveLastSetupFromState(state.value);
   clearSession();
   router.push({ name: 'host' });
 }

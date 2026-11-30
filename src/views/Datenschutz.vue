@@ -29,6 +29,9 @@ const router = useRouter();
             <h3 class="text-subtitle-2 mb-1">{{ t('datenschutz.noTrackingTitle') }}</h3>
             <p class="mb-4">{{ t('datenschutz.noTrackingBody') }}</p>
 
+            <h3 class="text-subtitle-2 mb-1">{{ t('datenschutz.localStorageTitle') }}</h3>
+            <p class="mb-4" data-test="datenschutz-local-storage">{{ t('datenschutz.localStorageBody') }}</p>
+
             <h3 class="text-subtitle-2 mb-1">{{ t('datenschutz.rightsTitle') }}</h3>
             <p class="mb-4">{{ t('datenschutz.rightsBody') }}</p>
 
