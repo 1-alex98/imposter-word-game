@@ -165,3 +165,44 @@ test('version mismatch is blocking', async ({ page }) => {
   await expect(page.getByTestId('version-mismatch')).toBeVisible();
   await expect(page.getByTestId('player-view')).toHaveCount(0);
 });
+
+test('new game pre-fills the previous names (story 6.3)', async ({ page }) => {
+  await page.goto('/');
+  const names = ['Anna', 'Björn', 'Carl', 'Dora', 'Eve'];
+  await page.getByTestId('add-player').click();
+  for (let i = 0; i < names.length; i++) {
+    await page.getByTestId(`name-input-${i}`).locator('input').fill(names[i]);
+  }
+  await page.getByTestId('generate').click();
+  await page.getByTestId('pick-name-0').click();
+  await page.getByTestId('overflow-menu').click();
+  await page.getByTestId('new-game').click();
+
+  await expect(page.getByTestId('host-setup')).toBeVisible();
+  for (let i = 0; i < names.length; i++) {
+    await expect(page.getByTestId(`name-input-${i}`).locator('input')).toHaveValue(names[i]);
+  }
+  // Björn leaves, Finn joins.
+  await page.getByTestId('name-remove-1').click();
+  await page.getByTestId('add-player').click();
+  await page.getByTestId('name-input-4').locator('input').fill('Finn');
+  await page.getByTestId('generate').click();
+  for (const n of ['Anna', 'Carl', 'Dora', 'Eve', 'Finn']) {
+    await expect(page.getByRole('button', { name: n, exact: true })).toBeVisible();
+  }
+  await expect(page.getByRole('button', { name: 'Björn', exact: true })).toHaveCount(0);
+});
+
+test('plain visit weeks later still pre-fills the last roster (story 6.3)', async ({ page }) => {
+  await page.goto('/');
+  await page.evaluate(() =>
+    localStorage.setItem(
+      'imposter:lastSetup',
+      JSON.stringify({ names: ['Anna', 'Björn', 'Carl', 'Dora'], lang: 'en', difficulty: 'medium', hintsEnabled: true }),
+    ),
+  );
+  await page.goto('/');
+  await expect(page.getByTestId('name-input-1').locator('input')).toHaveValue('Björn');
+  await page.getByTestId('clear-names').click();
+  await expect(page.getByTestId('name-input-1').locator('input')).toHaveValue('');
+});

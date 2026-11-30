@@ -8,6 +8,7 @@ import { loadWords } from '@/content/loadWords';
 import { filterByDifficulty } from '@/core/words';
 import type { WordEntry } from '@/content/types';
 import ShareControls from '@/components/ShareControls.vue';
+import { saveLastSetupFromState } from '@/core/lastSetup';
 import RoundTransition from '@/components/RoundTransition.vue';
 
 type Stage = 'pre-reveal' | 'reveal' | 'play' | 'imposter-revealed';
@@ -176,6 +177,9 @@ function onTransitionDone() {
 
 function newGame() {
   cancelTimer();
+  // Pre-fill the next game with this one's names + settings (story 6.3) —
+  // also when this device only joined the game rather than hosting it.
+  if (state.value) saveLastSetupFromState(state.value);
   clearSession();
   router.push({ name: 'host' });
 }

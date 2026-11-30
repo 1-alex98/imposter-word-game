@@ -113,4 +113,134 @@ describe('HostSetup', () => {
     await flushPromises();
     expect(i18n.global.locale.value).toBe('de');
   });
+
+  // Story 6.3 — pre-fill from the previous game.
+  describe('pre-fill from last game', () => {
+    function storeLast(setup: unknown) {
+      window.localStorage.setItem('imposter:lastSetup', JSON.stringify(setup));
+    }
+    function inputValues(wrapper: ReturnType<typeof mount>): string[] {
+      return wrapper
+        .findAll('[data-test^="name-input-"] input')
+        .map((i) => (i.element as HTMLInputElement).value);
+    }
+
+    it('starts with 4 empty rows and no clear button when nothing is stored', async () => {
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      expect(inputValues(wrapper)).toEqual(['', '', '', '']);
+      expect(wrapper.find('[data-test="clear-names"]').exists()).toBe(false);
+    });
+
+    it('pre-fills names and settings of the last game', async () => {
+      storeLast({
+        names: ['Anna', 'Björn', 'Carl', 'Dora', 'Eve'],
+        lang: 'de',
+        difficulty: 'medium',
+        hintsEnabled: true,
+      });
+      const router = makeRouter();
+      const wrapper = mount(HostSetup, { global: { plugins: [router] } });
+      await flushPromises();
+      expect(inputValues(wrapper)).toEqual(['Anna', 'Björn', 'Carl', 'Dora', 'Eve']);
+      expect(i18n.global.locale.value).toBe('de');
+
+      // Remove one, add one, generate: payload carries the edited roster + settings.
+      await wrapper.find('[data-test="name-remove-1"]').trigger('click');
+      await wrapper.find('[data-test="add-player"]').trigger('click');
+      await wrapper.find('[data-test="name-input-4"] input').setValue('Finn');
+      const pushSpy = vi.spyOn(router, 'push');
+      await wrapper.find('[data-test="generate"]').trigger('click');
+      await flushPromises();
+      const arg = pushSpy.mock.calls[0][0] as { query: { g: string } };
+      const decoded = decodeState(arg.query.g);
+      expect(decoded.names).toEqual(['Anna', 'Carl', 'Dora', 'Eve', 'Finn']);
+      expect(decoded.lang).toBe('de');
+      expect(decoded.difficulty).toBe('medium');
+      expect(decoded.hintsEnabled).toBe(true);
+      // ...and that roster becomes the next "last setup".
+      const saved = JSON.parse(window.localStorage.getItem('imposter:lastSetup') ?? '{}');
+      expect(saved.names).toEqual(['Anna', 'Carl', 'Dora', 'Eve', 'Finn']);
+    });
+
+    it('pads a short stored roster to 4 rows', async () => {
+      storeLast({ names: ['Anna', 'Björn'], lang: 'en', difficulty: 'easy', hintsEnabled: false });
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      expect(inputValues(wrapper)).toEqual(['Anna', 'Björn', '', '']);
+    });
+
+    it('clear names resets to 4 empty rows', async () => {
+      storeLast({
+        names: ['Anna', 'Björn', 'Carl', 'Dora', 'Eve'],
+        lang: 'en',
+        difficulty: 'easy',
+        hintsEnabled: false,
+      });
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      await wrapper.find('[data-test="clear-names"]').trigger('click');
+      expect(inputValues(wrapper)).toEqual(['', '', '', '']);
+      expect(wrapper.find('[data-test="clear-names"]').exists()).toBe(false);
+    });
+
+    it.each([
+      [{ names: 'Anna', lang: 'xx' }],
+      [{ names: Array.from({ length: 13 }, (_, i) => `P${i}`), lang: 'en', difficulty: 'easy', hintsEnabled: false }],
+      [{ names: ['Anna', 5], lang: 'en', difficulty: 'easy', hintsEnabled: false }],
+      [{ names: ['Anna'], lang: 'en', difficulty: 'hard', hintsEnabled: false }],
+      [{ names: ['Anna'], lang: 'en', difficulty: 'easy', hintsEnabled: 'yes' }],
+      [{ names: ['  ', ''], lang: 'en', difficulty: 'easy', hintsEnabled: false }],
+    ])('ignores invalid stored data %#', async (bad) => {
+      storeLast(bad);
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      expect(inputValues(wrapper)).toEqual(['', '', '', '']);
+    });
+
+    it('trims, drops empty and duplicate stored names', async () => {
+      storeLast({
+        names: [' Anna ', '', 'anna', 'Björn', 'Carl', 'Dora'],
+        lang: 'en',
+        difficulty: 'easy',
+        hintsEnabled: false,
+      });
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      expect(inputValues(wrapper)).toEqual(['Anna', 'Björn', 'Carl', 'Dora']);
+    });
+
+    it('does not override a language already chosen in this session', async () => {
+      storeLast({ names: ['Anna'], lang: 'de', difficulty: 'easy', hintsEnabled: false });
+      window.sessionStorage.setItem('imposter:locale', 'en');
+      i18n.global.locale.value = 'en';
+      mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      expect(i18n.global.locale.value).toBe('en');
+    });
+
+    it('clear button also resets leftover empty rows', async () => {
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      await wrapper.find('[data-test="add-player"]').trigger('click');
+      expect(wrapper.find('[data-test="clear-names"]').exists()).toBe(true);
+      await wrapper.find('[data-test="clear-names"]').trigger('click');
+      expect(inputValues(wrapper)).toEqual(['', '', '', '']);
+    });
+
+    it('works when localStorage is blocked', async () => {
+      const spy = vi.spyOn(window, 'localStorage', 'get').mockImplementation(() => {
+        throw new DOMException('insecure', 'SecurityError');
+      });
+      try {
+        const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+        await flushPromises();
+        expect(inputValues(wrapper)).toEqual(['', '', '', '']);
+        await fillFourNames(wrapper);
+        await wrapper.find('[data-test="generate"]').trigger('click');
+      } finally {
+        spy.mockRestore();
+      }
+    });
+  });
 });
