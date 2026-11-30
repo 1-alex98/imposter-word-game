@@ -40,6 +40,16 @@ export const i18n = createI18n({
   messages: { en, de },
 });
 
+/** True once a locale was chosen in this browser session. */
+export function hasSessionLocale(): boolean {
+  try {
+    const v = window.sessionStorage?.getItem(LOCALE_STORAGE_KEY);
+    return v === 'de' || v === 'en';
+  } catch {
+    return false;
+  }
+}
+
 export function setLocale(locale: Locale): void {
   i18n.global.locale.value = locale;
   if (typeof window !== 'undefined') {

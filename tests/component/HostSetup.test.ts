@@ -184,10 +184,47 @@ describe('HostSetup', () => {
       expect(wrapper.find('[data-test="clear-names"]').exists()).toBe(false);
     });
 
-    it('ignores invalid stored data', async () => {
-      storeLast({ names: 'Anna', lang: 'xx' });
+    it.each([
+      [{ names: 'Anna', lang: 'xx' }],
+      [{ names: Array.from({ length: 13 }, (_, i) => `P${i}`), lang: 'en', difficulty: 'easy', hintsEnabled: false }],
+      [{ names: ['Anna', 5], lang: 'en', difficulty: 'easy', hintsEnabled: false }],
+      [{ names: ['Anna'], lang: 'en', difficulty: 'hard', hintsEnabled: false }],
+      [{ names: ['Anna'], lang: 'en', difficulty: 'easy', hintsEnabled: 'yes' }],
+      [{ names: ['  ', ''], lang: 'en', difficulty: 'easy', hintsEnabled: false }],
+    ])('ignores invalid stored data %#', async (bad) => {
+      storeLast(bad);
       const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
       await flushPromises();
+      expect(inputValues(wrapper)).toEqual(['', '', '', '']);
+    });
+
+    it('trims, drops empty and duplicate stored names', async () => {
+      storeLast({
+        names: [' Anna ', '', 'anna', 'Björn', 'Carl', 'Dora'],
+        lang: 'en',
+        difficulty: 'easy',
+        hintsEnabled: false,
+      });
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      expect(inputValues(wrapper)).toEqual(['Anna', 'Björn', 'Carl', 'Dora']);
+    });
+
+    it('does not override a language already chosen in this session', async () => {
+      storeLast({ names: ['Anna'], lang: 'de', difficulty: 'easy', hintsEnabled: false });
+      window.sessionStorage.setItem('imposter:locale', 'en');
+      i18n.global.locale.value = 'en';
+      mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      expect(i18n.global.locale.value).toBe('en');
+    });
+
+    it('clear button also resets leftover empty rows', async () => {
+      const wrapper = mount(HostSetup, { global: { plugins: [makeRouter()] } });
+      await flushPromises();
+      await wrapper.find('[data-test="add-player"]').trigger('click');
+      expect(wrapper.find('[data-test="clear-names"]').exists()).toBe(true);
+      await wrapper.find('[data-test="clear-names"]').trigger('click');
       expect(inputValues(wrapper)).toEqual(['', '', '', '']);
     });
 

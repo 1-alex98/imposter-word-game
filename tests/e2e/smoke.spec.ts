@@ -192,3 +192,17 @@ test('new game pre-fills the previous names (story 6.3)', async ({ page }) => {
   }
   await expect(page.getByRole('button', { name: 'Björn', exact: true })).toHaveCount(0);
 });
+
+test('plain visit weeks later still pre-fills the last roster (story 6.3)', async ({ page }) => {
+  await page.goto('/');
+  await page.evaluate(() =>
+    localStorage.setItem(
+      'imposter:lastSetup',
+      JSON.stringify({ names: ['Anna', 'Björn', 'Carl', 'Dora'], lang: 'en', difficulty: 'medium', hintsEnabled: true }),
+    ),
+  );
+  await page.goto('/');
+  await expect(page.getByTestId('name-input-1').locator('input')).toHaveValue('Björn');
+  await page.getByTestId('clear-names').click();
+  await expect(page.getByTestId('name-input-1').locator('input')).toHaveValue('');
+});

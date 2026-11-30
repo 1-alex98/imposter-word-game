@@ -5,7 +5,7 @@ import { useI18n } from 'vue-i18n';
 import { MAX_PLAYERS, MIN_PLAYERS, validateNames, type HostErrorCode } from '@/core/host';
 import { encodeState, generateSeed, type Difficulty } from '@/core/state';
 import { useGameSession } from '@/composables/useGameSession';
-import { setLocale, type Locale } from '@/i18n';
+import { hasSessionLocale, setLocale, type Locale } from '@/i18n';
 import { loadLastSetup, saveLastSetup } from '@/core/lastSetup';
 
 const { t, locale } = useI18n();
@@ -22,12 +22,17 @@ const last = loadLastSetup();
 const names = ref<string[]>(
   last ? [...last.names, ...emptyRows()].slice(0, Math.max(MIN_PLAYERS, last.names.length)) : emptyRows(),
 );
-const lang = ref<Locale>(last?.lang ?? (locale.value as Locale));
+// The stored language only seeds a fresh session: once the host picked a
+// language in this session (e.g. then visited Impressum and came back), keep it.
+const useStoredLang = !!last && !hasSessionLocale();
+const lang = ref<Locale>(useStoredLang && last ? last.lang : (locale.value as Locale));
 const difficulty = ref<Difficulty>(last?.difficulty ?? 'easy');
 const hintsEnabled = ref<boolean>(last?.hintsEnabled ?? false);
-if (last && last.lang !== locale.value) setLocale(last.lang);
+if (useStoredLang && last && last.lang !== locale.value) setLocale(last.lang);
 
-const hasAnyName = computed(() => names.value.some((n) => n.trim().length > 0));
+const canClear = computed(
+  () => names.value.length > MIN_PLAYERS || names.value.some((n) => n.trim().length > 0),
+);
 // Suppress validation chrome until the user actually attempts to start a game;
 // nothing should look "wrong" before they've done anything.
 const attempted = ref<boolean>(false);
@@ -124,7 +129,9 @@ function onGenerate() {
                 @click="removeRow(i)"
               />
             </div>
-            <div class="d-flex flex-wrap align-center">
+            <!-- One non-wrapping row: a second line would make the host page scroll
+                 on small phones (SPEC 7.1). Clear is an icon button for that reason. -->
+            <div class="d-flex align-center">
               <v-btn
                 v-if="names.length < 12"
                 variant="text"
@@ -136,15 +143,16 @@ function onGenerate() {
               </v-btn>
               <v-spacer />
               <v-btn
-                v-if="hasAnyName"
+                v-if="canClear"
+                icon="mdi-account-multiple-remove"
                 variant="text"
                 color="secondary"
-                prepend-icon="mdi-account-multiple-remove"
+                size="small"
+                :aria-label="t('host.clearNames')"
+                :title="t('host.clearNames')"
                 data-test="clear-names"
                 @click="clearNames"
-              >
-                {{ t('host.clearNames') }}
-              </v-btn>
+              />
             </div>
             <div
               v-if="attempted && validation.formError"

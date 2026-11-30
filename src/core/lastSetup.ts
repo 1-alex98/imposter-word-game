@@ -41,8 +41,20 @@ export function loadLastSetup(): LastSetup | null {
   if (p.lang !== 'en' && p.lang !== 'de') return null;
   if (p.difficulty !== 'easy' && p.difficulty !== 'medium') return null;
   if (typeof p.hintsEnabled !== 'boolean') return null;
+  // Trim, drop empties and case-insensitive duplicates — the stored roster may
+  // come from a hand-crafted game URL via "New game".
+  const seen = new Set<string>();
+  const names: string[] = [];
+  for (const raw of p.names as string[]) {
+    const n = raw.trim();
+    const key = n.toLocaleLowerCase();
+    if (n.length === 0 || seen.has(key)) continue;
+    seen.add(key);
+    names.push(n);
+  }
+  if (names.length === 0) return null;
   return {
-    names: p.names as string[],
+    names,
     lang: p.lang,
     difficulty: p.difficulty,
     hintsEnabled: p.hintsEnabled,
