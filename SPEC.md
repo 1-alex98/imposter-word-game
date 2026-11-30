@@ -112,7 +112,7 @@ Not needed
 - **Frontend stack:** Vue 3 + Vite + TypeScript.
 - **UI library:** Vuetify (Material Design components for Vue) + Material Design Icons.
 - **i18n:** `vue-i18n` (de / en).
-- **State:** URL fragment is the source of truth; local component state for ephemeral UI; `sessionStorage` for per-URL name pick. No store library needed at this scale.
+- **State:** URL fragment is the source of truth; local component state for ephemeral UI; `localStorage`, keyed by the game's seed, for the player's name pick + current round so a dropped/re-opened tab resumes the game (PLAN 6.1). No store library needed at this scale.
 - **Version field:** the URL also carries an app+data `version` (injected at build time, e.g. from a content hash of the bundle + word-list files). On boot every device compares it to its built-in version and refuses to play on mismatch (see §8 risks).
 - **PWA:** `vite-plugin-pwa` (Workbox under the hood) for manifest + service worker. See caching strategy below.
 - **QR:** small client-side QR generator library (specific lib TBD; target ≤ ~10 KB gzipped).

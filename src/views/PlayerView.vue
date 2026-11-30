@@ -76,7 +76,9 @@ const shareUrl = computed(() =>
 );
 
 const role = computed(() => {
-  if (!state.value || playerIndex.value < 0) return null;
+  // A restored name (story 6.1) means we can render in-game before the word
+  // list has loaded — no role until there are words to pick from.
+  if (!state.value || playerIndex.value < 0 || words.value.length === 0) return null;
   return roleFor({
     playerIndex: playerIndex.value,
     seed: state.value.seed,

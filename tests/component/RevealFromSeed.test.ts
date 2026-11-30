@@ -52,6 +52,7 @@ async function mountWith(seed: number, lang: 'en' | 'de', difficulty: 'easy' | '
 describe('Reveal screen pulls word + hint from the seed list (story 3.1)', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();

@@ -62,6 +62,7 @@ async function mountPlayer(hintsEnabled = false) {
 describe('Story 2.7 — hints default off', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
   });
 
   it('hints switch defaults to off; generated URL has hintsEnabled=false', async () => {
@@ -81,6 +82,7 @@ describe('Story 2.7 — hints default off', () => {
 describe('Story 2.7 — auto-hide 8s + re-reveal', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();
@@ -134,6 +136,7 @@ describe('Story 2.7 — auto-hide 8s + re-reveal', () => {
 describe('Story 2.7 — change-name gated on role-not-yet-viewed', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();
@@ -170,6 +173,7 @@ describe('Story 2.7 — change-name gated on role-not-yet-viewed', () => {
 describe('Story 2.7 — QR dialog hosts share controls', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();

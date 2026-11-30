@@ -48,6 +48,7 @@ async function mountPlayer() {
 describe('word list load error (story 3.4)', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
   });

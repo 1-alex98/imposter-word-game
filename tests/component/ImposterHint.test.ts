@@ -64,6 +64,7 @@ function imposterNameFor(seed: number, round: number, _difficulty: 'easy' | 'med
 describe('Imposter hint (story 2.5)', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();
