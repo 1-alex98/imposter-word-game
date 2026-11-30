@@ -16,7 +16,14 @@ export function resolveDefaultLocale(navLang: string | undefined): Locale {
 
 function initialLocale(): Locale {
   if (typeof window !== 'undefined') {
-    const stored = window.sessionStorage?.getItem(LOCALE_STORAGE_KEY);
+    // Reading sessionStorage throws when the browser blocks site data
+    // (e.g. Safari "Block all cookies") — that must not kill the app at boot.
+    let stored: string | null = null;
+    try {
+      stored = window.sessionStorage?.getItem(LOCALE_STORAGE_KEY) ?? null;
+    } catch {
+      /* storage blocked */
+    }
     if (stored === 'de' || stored === 'en') return stored;
     return resolveDefaultLocale(window.navigator?.language);
   }
@@ -36,6 +43,10 @@ export const i18n = createI18n({
 export function setLocale(locale: Locale): void {
   i18n.global.locale.value = locale;
   if (typeof window !== 'undefined') {
-    window.sessionStorage?.setItem(LOCALE_STORAGE_KEY, locale);
+    try {
+      window.sessionStorage?.setItem(LOCALE_STORAGE_KEY, locale);
+    } catch {
+      /* storage blocked */
+    }
   }
 }

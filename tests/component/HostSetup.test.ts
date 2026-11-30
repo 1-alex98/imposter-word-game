@@ -32,6 +32,7 @@ function findControl(wrapper: ReturnType<typeof mount>, testId: string) {
 describe('HostSetup', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     i18n.global.locale.value = 'en';
   });
 

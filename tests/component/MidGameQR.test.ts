@@ -54,6 +54,7 @@ async function mountAtRound(round: number) {
 describe('mid-game QR share (story 2.6)', () => {
   beforeEach(() => {
     window.sessionStorage.clear();
+    window.localStorage.clear();
     setLocationSearch('');
     useGameSession().reload();
     vi.useFakeTimers();
