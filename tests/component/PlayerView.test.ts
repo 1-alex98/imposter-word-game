@@ -271,6 +271,59 @@ describe('PlayerView', () => {
     expect(window.localStorage.getItem('imposter:game:12345')).toBeNull();
   });
 
+  it('going back a round sticks across a reload, even with a stale ?r', async () => {
+    const payload = urlPayload();
+    const wrapper = await mountWithPayload(payload);
+    await wrapper.find('[data-test="pick-name-0"]').trigger('click');
+    const session = useGameSession();
+    session.setRound(4);
+    session.setRound(3); // round picker: back one
+    await flushPromises();
+    wrapper.unmount();
+
+    // A tab restored with an older URL that still says r=4.
+    setLocationSearch(`?g=${payload}&r=4`);
+    session.reload();
+    expect(session.round.value).toBe(3);
+  });
+
+  it('adopts newer progress written by another tab, in either direction', async () => {
+    const wrapper = await mountWithPayload(urlPayload());
+    await wrapper.find('[data-test="pick-name-0"]').trigger('click');
+    const session = useGameSession();
+    session.setRound(4);
+    const mine = JSON.parse(window.localStorage.getItem('imposter:game:12345') ?? '{}');
+
+    // Another tab went back to round 3 afterwards.
+    window.localStorage.setItem(
+      'imposter:game:12345',
+      JSON.stringify({ ...mine, round: 3, updatedAt: mine.updatedAt + 10 }),
+    );
+    session.syncFromStorage();
+    expect(session.round.value).toBe(3);
+    expect(new URLSearchParams(window.location.search).get('r')).toBe('3');
+
+    // Older data than what this tab knows is ignored.
+    window.localStorage.setItem(
+      'imposter:game:12345',
+      JSON.stringify({ ...mine, round: 9, updatedAt: mine.updatedAt - 10 }),
+    );
+    session.syncFromStorage();
+    expect(session.round.value).toBe(3);
+  });
+
+  it('ignores a stored round start in the future', async () => {
+    const payload = urlPayload();
+    window.localStorage.setItem(
+      'imposter:game:12345',
+      JSON.stringify({ name: 'Anna', round: 2, roundStartedAt: Date.now() + 3_600_000, updatedAt: Date.now() }),
+    );
+    setLocationSearch(`?g=${payload}`);
+    const session = useGameSession();
+    session.reload();
+    expect(session.roundStartedAt.value).toBeLessThanOrEqual(Date.now());
+  });
+
   it('keeps working when localStorage throws (blocked site data)', async () => {
     const spy = vi.spyOn(window, 'localStorage', 'get').mockImplementation(() => {
       throw new DOMException('The operation is insecure.', 'SecurityError');

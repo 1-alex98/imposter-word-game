@@ -1,6 +1,7 @@
 import { computed, ref } from 'vue';
 import { decodeState, type GameState, StateDecodeError } from '@/core/state';
 import {
+  PROGRESS_PREFIX,
   clearProgress,
   loadProgress,
   pruneProgress,
@@ -37,13 +38,22 @@ function writeRoundToUrl(n: number): void {
 // the browser dropping the tab, a new tab, or re-scanning the QR code
 // (story 6.1). The URL alone can't do that: the original link has no ?r and
 // sessionStorage is per tab.
+//
+// `lastSyncedAt` is the updatedAt of the progress this tab last wrote or
+// adopted. Anything newer in storage was written by another tab of the same
+// game and wins — in either direction, so going *back* a round sticks too.
+let lastSyncedAt = 0;
+
 function persist(): void {
   if (!state.value) return;
+  // Never let a later or equal timestamp collide with another tab's write.
+  const updatedAt = Math.max(Date.now(), lastSyncedAt + 1);
+  lastSyncedAt = updatedAt;
   saveProgress(state.value.seed, {
     name: chosenName.value,
     round: round.value,
     roundStartedAt: roundStartedAt.value,
-    updatedAt: Date.now(),
+    updatedAt,
   });
 }
 
@@ -73,8 +83,12 @@ function loadFromUrl(): void {
     chosenName.value =
       stored?.name && decoded.names.includes(stored.name) ? stored.name : null;
     round.value = resolveRound(parseRoundParam(params), stored?.round ?? null);
+    // A start time in the future (clock change, bad data) would keep the
+    // early-reveal confirm dialog up forever — fall back to now.
     roundStartedAt.value =
-      stored && stored.round === round.value ? stored.roundStartedAt : now;
+      stored && stored.round === round.value && stored.roundStartedAt <= now
+        ? stored.roundStartedAt
+        : now;
     roleViewedThisSession.value = false;
     writeRoundToUrl(round.value);
     persist();
@@ -88,19 +102,21 @@ function loadFromUrl(): void {
   }
 }
 
-// A backgrounded tab can be stale: the same game may have advanced in another
-// tab (e.g. the player re-opened the link). Catch up when we become visible.
+// A backgrounded tab can be stale: the same game may have moved on in another
+// tab (e.g. the player re-opened the link). Adopt anything newer than what this
+// tab last wrote/adopted — when we become visible, or when another tab writes.
 function syncFromStorage(): void {
   if (!state.value) return;
   const stored = loadProgress(state.value.seed);
-  if (!stored) return;
-  if (stored.round > round.value) {
+  if (!stored || stored.updatedAt <= lastSyncedAt) return;
+  lastSyncedAt = stored.updatedAt;
+  if (stored.round !== round.value) {
     round.value = stored.round;
     roundStartedAt.value = stored.roundStartedAt;
     roleViewedThisSession.value = false;
     writeRoundToUrl(round.value);
   }
-  if (!chosenName.value && stored.name && state.value.names.includes(stored.name)) {
+  if (stored.name && state.value.names.includes(stored.name)) {
     chosenName.value = stored.name;
   }
 }
@@ -113,16 +129,21 @@ if (typeof window !== 'undefined') {
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') syncFromStorage();
   });
+  window.addEventListener('storage', (e) => {
+    if (e.key === null || e.key.startsWith(PROGRESS_PREFIX)) syncFromStorage();
+  });
 }
 
 function setChosenName(name: string): void {
   if (!state.value) return;
+  syncFromStorage(); // don't write back a stale round
   chosenName.value = name;
   persist();
 }
 
 function clearChosenName(): void {
   if (!state.value) return;
+  syncFromStorage(); // don't write back a stale round
   chosenName.value = null;
   roleViewedThisSession.value = false;
   persist();
