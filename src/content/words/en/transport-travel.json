@@ -1,0 +1,512 @@
+[
+  {
+    "word": "Car",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bus",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Train",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bicycle",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Motorcycle",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Truck",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Taxi",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Airplane",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Helicopter",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boat",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ship",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tram",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Scooter",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Van",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ambulance",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tractor",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Subway",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sailboat",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ferry",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Submarine",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Caravan",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Limousine",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jeep",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bulldozer",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cruise ship",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hot air balloon",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rowing boat",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fire truck",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Police car",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cable car",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Moped",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Yacht",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Canoe",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sled",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pickup truck",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Garbage truck",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Raft",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Parachute",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Suitcase",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hotel",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ticket",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Passport",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flight",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Road",
+    "hint": "traffic",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Highway",
+    "hint": "traffic",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Traffic light",
+    "hint": "traffic",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Traffic jam",
+    "hint": "traffic",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wheel",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Engine",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tire",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seat belt",
+    "hint": "car part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Luggage",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Postcard",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Souvenir",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hostel",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Trip",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Roundabout",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Petrol",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Horn",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brake",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Steering wheel",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Headlight",
+    "hint": "car part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "License plate",
+    "hint": "car part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Speed limit",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Road trip",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Train ticket",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bike lane",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zebra crossing",
+    "hint": "traffic",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Traffic sign",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Passenger",
+    "hint": "person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Horse carriage",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Motorboat",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Steamboat",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lifeboat",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Minibus",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sports car",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Race car",
+    "hint": "vehicle",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Excavator",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Steam train",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ski lift",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Airship",
+    "hint": "vehicle",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Driving license",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gas pedal",
+    "hint": "car part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rear mirror",
+    "hint": "car part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Airbag",
+    "hint": "car part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bus stop",
+    "hint": "traffic",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Railway",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Crosswalk",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Speeding ticket",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Car crash",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Traffic cop",
+    "hint": "person",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vacation",
+    "hint": "travel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sightseeing tour",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Luggage cart",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Life jacket",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Room key",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Package tour",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Guidebook",
+    "hint": "travel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rest area",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Truck stop",
+    "hint": "traffic",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Car seat",
+    "hint": "car part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spare tire",
+    "hint": "car part",
+    "difficulty": "medium"
+  }
+]

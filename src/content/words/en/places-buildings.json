@@ -1,0 +1,517 @@
+[
+  {
+    "word": "Supermarket",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bakery",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pharmacy",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bank",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Restaurant",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cafe",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mall",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Market",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bookshop",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pub",
+    "hint": "going out",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bar",
+    "hint": "going out",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nightclub",
+    "hint": "going out",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Casino",
+    "hint": "going out",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gas station",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Park",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Playground",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zoo",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cemetery",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Square",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fountain",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Street",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Town hall",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Courthouse",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gym",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Swimming pool",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Library",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Museum",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cinema",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Church",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mosque",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Temple",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Prison",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hospital",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Post office",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Police station",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fire station",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "University",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kindergarten",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Embassy",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Theatre",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Opera house",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Art gallery",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aquarium",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Amusement park",
+    "hint": "public place",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Building",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "House",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tower",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bridge",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Factory",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skyscraper",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Barn",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lighthouse",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pyramid",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cathedral",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Monastery",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Synagogue",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Warehouse",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Greenhouse",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tunnel",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dam",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Power station",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Apartment block",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cottage",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Villa",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hut",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bungalow",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Igloo",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shed",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stable",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Workshop",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tent",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gate",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Statue",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Monument",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mill",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dock",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pier",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Well",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flower shop",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Toy store",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shoe store",
+    "hint": "shop",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Furniture store",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jeweller",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Department store",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Travel agency",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pet shop",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fish market",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Castle",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Palace",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chapel",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Town square",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Alley",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Beer garden",
+    "hint": "going out",
+    "difficulty": "medium"
+  },
+  {
+    "word": "School yard",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Observatory",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cabin",
+    "hint": "building",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Farmhouse",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Office building",
+    "hint": "building",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Laundry",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Car wash",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tattoo studio",
+    "hint": "shop",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sauna",
+    "hint": "public place",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spa",
+    "hint": "public place",
+    "difficulty": "medium"
+  }
+]

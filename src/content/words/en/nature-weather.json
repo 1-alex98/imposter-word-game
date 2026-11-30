@@ -1,0 +1,612 @@
+[
+  {
+    "word": "Rain",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Snow",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wind",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Storm",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cloud",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fog",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ice",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thunder",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lightning",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rainbow",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sunshine",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hail",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Puddle",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Frost",
+    "hint": "weather",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sun",
+    "hint": "sky",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Moon",
+    "hint": "sky",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Star",
+    "hint": "sky",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sky",
+    "hint": "sky",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sunset",
+    "hint": "sky",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sunrise",
+    "hint": "sky",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Night",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Day",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shadow",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mountain",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hill",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "River",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lake",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sea",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ocean",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Beach",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Forest",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Island",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Desert",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Valley",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cave",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Waterfall",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Field",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Meadow",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rock",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stone",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sand",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wave",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pond",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stream",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Coast",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jungle",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cliff",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mud",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fire",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Smoke",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Air",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Earth",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Grass",
+    "hint": "landscape",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tree",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flower",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leaf",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rose",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seed",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Root",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Branch",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bush",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Garden",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sunflower",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tulip",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Plant",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wood",
+    "hint": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Moss",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pine",
+    "hint": "plant",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tornado",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hurricane",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drought",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flood",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blizzard",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Snowflake",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thunderstorm",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Breeze",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mist",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Avalanche",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Monsoon",
+    "hint": "weather",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Comet",
+    "hint": "sky",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eclipse",
+    "hint": "sky",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Horizon",
+    "hint": "sky",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aurora",
+    "hint": "sky",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Volcano",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Glacier",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Canyon",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Swamp",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Iceberg",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reef",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Plain",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Peak",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Summit",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dune",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Oasis",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Geyser",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spring",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fjord",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tide",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Earthquake",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Landslide",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rainforest",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bay",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Crater",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pebble",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Boulder",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lava",
+    "hint": "landscape",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cactus",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fern",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bamboo",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Orchid",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Daisy",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dandelion",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lily",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thorn",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Petal",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blossom",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Oak",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ivy",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seaweed",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Trunk",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lawn",
+    "hint": "plant",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hedge",
+    "hint": "plant",
+    "difficulty": "medium"
+  }
+]

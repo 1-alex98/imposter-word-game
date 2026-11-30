@@ -1,0 +1,492 @@
+[
+  {
+    "word": "Hose",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jacke",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hemd",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pullover",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kleid",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rock",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mantel",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "T-Shirt",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jeans",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Socke",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Unterhose",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlafanzug",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Anzug",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bluse",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Weste",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Badehose",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bikini",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shorts",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kapuzenpullover",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Strumpfhose",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jogginghose",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Regenjacke",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Winterjacke",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sakko",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Krawatte",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trainingsanzug",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nachthemd",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Badeanzug",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Trikot",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Poloshirt",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Leggings",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Latzhose",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lederjacke",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Minirock",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Morgenmantel",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hochzeitskleid",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Abendkleid",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Daunenjacke",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Regenmantel",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Büstenhalter",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Boxershorts",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lederhose",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dirndl",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schuh",
+    "hint": "Schuhe",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stiefel",
+    "hint": "Schuhe",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sandale",
+    "hint": "Schuhe",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Turnschuh",
+    "hint": "Schuhe",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pantoffel",
+    "hint": "Schuhe",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hausschuh",
+    "hint": "Schuhe",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gummistiefel",
+    "hint": "Schuhe",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flipflop",
+    "hint": "Schuhe",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ballerina",
+    "hint": "Schuhe",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mütze",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hut",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schal",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Handschuh",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gürtel",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Handtasche",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rucksack",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kappe",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenbrille",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Geldbeutel",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stirnband",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kopftuch",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hosenträger",
+    "hint": "Accessoire",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnenhut",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Strohhut",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zylinder",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Armbanduhr",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Haarspange",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Umhängetasche",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gürteltasche",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schleier",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ring",
+    "hint": "Schmuck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Halskette",
+    "hint": "Schmuck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Armband",
+    "hint": "Schmuck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ohrring",
+    "hint": "Schmuck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brosche",
+    "hint": "Schmuck",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Goldkette",
+    "hint": "Schmuck",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Piercing",
+    "hint": "Schmuck",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ehering",
+    "hint": "Schmuck",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wollpullover",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sommerkleid",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wintermantel",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sweatshirt",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Strickjacke",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rollkragenpullover",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jeansjacke",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "High Heels",
+    "hint": "Schuhe",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wollmütze",
+    "hint": "Accessoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Goldring",
+    "hint": "Schmuck",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Silberkette",
+    "hint": "Schmuck",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Perlenkette",
+    "hint": "Schmuck",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bademantel",
+    "hint": "Kleidung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pelzmantel",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kittel",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Arbeitshose",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tracht",
+    "hint": "Kleidung",
+    "difficulty": "medium"
+  }
+]

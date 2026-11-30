@@ -1,0 +1,482 @@
+[
+  {
+    "word": "Head",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hair",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eye",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ear",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nose",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mouth",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tooth",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tongue",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lip",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Neck",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Shoulder",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Arm",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Elbow",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hand",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Finger",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thumb",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chest",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Back",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Belly",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leg",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Knee",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Foot",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toe",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heel",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skin",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heart",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brain",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bone",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Muscle",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cheek",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chin",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Forehead",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eyebrow",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Beard",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wrist",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hip",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ankle",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stomach",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lung",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Throat",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fist",
+    "hint": "body part",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cold",
+    "hint": "illness",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fever",
+    "hint": "illness",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Headache",
+    "hint": "illness",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toothache",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flu",
+    "hint": "illness",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Allergy",
+    "hint": "illness",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sneeze",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Medicine",
+    "hint": "medical",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pill",
+    "hint": "medical",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bandage",
+    "hint": "medical",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Injection",
+    "hint": "medical",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thermometer",
+    "hint": "medical",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wheelchair",
+    "hint": "medical",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Surgery",
+    "hint": "medical",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vaccine",
+    "hint": "medical",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bath",
+    "hint": "hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Perfume",
+    "hint": "hygiene",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Liver",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kidney",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spine",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rib",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skull",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jaw",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eyelash",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eyelid",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nostril",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Armpit",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thigh",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Waist",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skeleton",
+    "hint": "body part",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Asthma",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Diabetes",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Infection",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rash",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sunburn",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nosebleed",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cramp",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bruise",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scar",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blister",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hiccup",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Migraine",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Virus",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bacteria",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wrinkle",
+    "hint": "illness",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stethoscope",
+    "hint": "medical",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Syringe",
+    "hint": "medical",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Prescription",
+    "hint": "medical",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Antibiotic",
+    "hint": "medical",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Painkiller",
+    "hint": "medical",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Deodorant",
+    "hint": "hygiene",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Floss",
+    "hint": "hygiene",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mouthwash",
+    "hint": "hygiene",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lotion",
+    "hint": "hygiene",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sunscreen",
+    "hint": "hygiene",
+    "difficulty": "medium"
+  }
+]

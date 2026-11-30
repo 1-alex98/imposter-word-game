@@ -1,0 +1,622 @@
+[
+  {
+    "word": "Hexe",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zauberer",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fee",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zwerg",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Riese",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Prinzessin",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Prinz",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Einhorn",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Meerjungfrau",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zauberstab",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zaubertrank",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rotkäppchen",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Aschenputtel",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schneewittchen",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dornröschen",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rumpelstilzchen",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lebkuchenhaus",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zauberspiegel",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Märchenbuch",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kobold",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Elfe",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vampir",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zombie",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Werwolf",
+    "hint": "Märchen",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schatzkarte",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schatztruhe",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Froschkönig",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kristallkugel",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flaschengeist",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Phönix",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Troll",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hobbit",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Minotaurus",
+    "hint": "Märchen",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Geist",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magie",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zauberspruch",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fluch",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ritter",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwert",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schild",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rüstung",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krone",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thron",
+    "hint": "Fantasy",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magier",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Amulett",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Labyrinth",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mumie",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Golem",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kraken",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Atlantis",
+    "hint": "Fantasy",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Astronaut",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Planet",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Weltraum",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Satellit",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Raumschiff",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ufo",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Außerirdischer",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Komet",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Galaxie",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mars",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jupiter",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Saturn",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Raumanzug",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mondlandung",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Meteorit",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwarzes Loch",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Raumstation",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sonnensystem",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Venus",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Merkur",
+    "hint": "Weltraum",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Asteroid",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Urknall",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Supernova",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kosmonaut",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Neptun",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Uranus",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pluto",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weltall",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schwerelosigkeit",
+    "hint": "Weltraum",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pirat",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Piratenschiff",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Totenkopf",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pyramide",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dinosaurier",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Steinzeit",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mammut",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pharao",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kaiser",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wikinger",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Römer",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gladiator",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kolosseum",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mittelalter",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Burggraben",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zugbrücke",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cowboy",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kanone",
+    "hint": "Geschichte",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sphinx",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kreuzritter",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schwertkampf",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Burgherr",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hofnarr",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Henker",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scheiterhaufen",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Folterkammer",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Katapult",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rammbock",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Streitaxt",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wappen",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lanze",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kettenhemd",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Armbrust",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bogenschütze",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Römerstraße",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aquädukt",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Amphitheater",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Akropolis",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Parthenon",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Neandertaler",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Segelschiff",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tipi",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Samurai",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ninja",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shogun",
+    "hint": "Geschichte",
+    "difficulty": "medium"
+  }
+]

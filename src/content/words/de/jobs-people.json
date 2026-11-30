@@ -1,0 +1,652 @@
+[
+  {
+    "word": "Arzt",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lehrer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Polizist",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Feuerwehrmann",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Koch",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bäcker",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fahrer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bauer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schüler",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Verkäufer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Friseur",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Maler",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Soldat",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zahnarzt",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krankenschwester",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Metzger",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gärtner",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kellner",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Postbote",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tierarzt",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sänger",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schauspieler",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dieb",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Detektiv",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fotograf",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mechaniker",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Elektriker",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tischler",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Busfahrer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Taxifahrer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Reporter",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sekretärin",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chef",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Richter",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rentner",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Student",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mutter",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vater",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bruder",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwester",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Oma",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Opa",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Onkel",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tante",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cousin",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Baby",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sohn",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tochter",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kind",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eltern",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwiegermutter",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zwilling",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Enkel",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Neffe",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nichte",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ehemann",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ehefrau",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Freund",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Freundin",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nachbar",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gast",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Anwalt",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Apotheker",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Architekt",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Journalist",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pfarrer",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Priester",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mönch",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nonne",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schneider",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schreiner",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klempner",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dachdecker",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Maurer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schornsteinfeger",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zimmermann",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bibliothekar",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Buchhalter",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schaffner",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kapitän",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Matrose",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fischer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jäger",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Förster",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hausmeister",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bankier",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Makler",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hebamme",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chirurg",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tänzer",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dirigent",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pianist",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bildhauer",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dolmetscher",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Politiker",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bürgermeister",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Präsident",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kanzler",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Botschafter",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spion",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zöllner",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wachmann",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Türsteher",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Barkeeper",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kassierer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Müllmann",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lieferant",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Trainer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schiedsrichter",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Moderator",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Komiker",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Akrobat",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wissenschaftler",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ingenieur",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Programmierer",
+    "hint": "Beruf",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Designer",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pfleger",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Archäologe",
+    "hint": "Beruf",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Großeltern",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Geschwister",
+    "hint": "Familie",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stiefmutter",
+    "hint": "Familie",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schwager",
+    "hint": "Familie",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schwägerin",
+    "hint": "Familie",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schwiegervater",
+    "hint": "Familie",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Verwandter",
+    "hint": "Person",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nachbarin",
+    "hint": "Person",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kollege",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Partner",
+    "hint": "Person",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Teenager",
+    "hint": "Person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Erwachsener",
+    "hint": "Person",
+    "difficulty": "easy"
+  }
+]

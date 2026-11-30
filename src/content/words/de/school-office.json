@@ -1,0 +1,512 @@
+[
+  {
+    "word": "Klassenzimmer",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tafel",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kreide",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heft",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schulbuch",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schulranzen",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hausaufgabe",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zeugnis",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pause",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pausenhof",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Klasse",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stundenplan",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Prüfung",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Klassenarbeit",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schulbus",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schulbank",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schultüte",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ferien",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mathe",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sportunterricht",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Diktat",
+    "hint": "Schule",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Aula",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mensa",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lehrerzimmer",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Referat",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klassenfahrt",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nachhilfe",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Abitur",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Abschlussprüfung",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Elternabend",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zirkel",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Globus",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klassenbuch",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hörsaal",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vorlesung",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Studium",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seminar",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Semester",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lehrbuch",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Whiteboard",
+    "hint": "Schule",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bleistift",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kugelschreiber",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Buntstift",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Filzstift",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Füller",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Radiergummi",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lineal",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schere",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Block",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Notizbuch",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Textmarker",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stempel",
+    "hint": "Schreibzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Geodreieck",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Notizzettel",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Büroklammer",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tacker",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Locher",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ordner",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aktenordner",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lesezeichen",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pinnwand",
+    "hint": "Schreibzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Büro",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bürostuhl",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Besprechung",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Aktentasche",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kantine",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Feierabend",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gehalt",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Urlaub",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Konferenzraum",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Terminkalender",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schublade",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Visitenkarte",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Firma",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rechnung",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vertrag",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Formular",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Unterschrift",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bewerbung",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lebenslauf",
+    "hint": "Büro",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sitzung",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Meeting",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Praktikum",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Überstunden",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Protokoll",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tagesordnung",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Präsentation",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Betriebsfeier",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mitarbeiter",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Abteilung",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gleitzeit",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Homeoffice",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dienstreise",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fortbildung",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vorstellungsgespräch",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Arbeitszeugnis",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Poststelle",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zeiterfassung",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gehaltsabrechnung",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kündigung",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Arbeitsvertrag",
+    "hint": "Büro",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kaffeepause",
+    "hint": "Büro",
+    "difficulty": "medium"
+  }
+]

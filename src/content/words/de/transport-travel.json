@@ -1,0 +1,652 @@
+[
+  {
+    "word": "Auto",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bus",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zug",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fahrrad",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flugzeug",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schiff",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Motorrad",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Taxi",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lastwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Straßenbahn",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "U-Bahn",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hubschrauber",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boot",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Roller",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Traktor",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krankenwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Feuerwehrauto",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Polizeiauto",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wohnmobil",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fähre",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Segelboot",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kutsche",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rakete",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlitten",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Skateboard",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tretroller",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kinderwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Anhänger",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bagger",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kran",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heißluftballon",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Segelflugzeug",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rennwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cabrio",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Müllwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Abschleppwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Panzer",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "U-Boot",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kreuzfahrtschiff",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Motorboot",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kanu",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gondel",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Seilbahn",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sessellift",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lokomotive",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Güterzug",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wohnwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Limousine",
+    "hint": "Fahrzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lieferwagen",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dreirad",
+    "hint": "Fahrzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ampel",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zebrastreifen",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stau",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Autobahn",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Straße",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kreuzung",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kreisverkehr",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tunnel",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Parkhaus",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Führerschein",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kennzeichen",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blinker",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hupe",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Reifen",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lenkrad",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bremse",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Motor",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Benzin",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Diesel",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sicherheitsgurt",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Airbag",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scheibenwischer",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tacho",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kofferraum",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Autoschlüssel",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Navi",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fahrplan",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fahrkarte",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Haltestelle",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bahnsteig",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gleis",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pilot",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stewardess",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bordstein",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Radweg",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bürgersteig",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Verkehrsschild",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Stoppschild",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Baustelle",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Umleitung",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Radarfalle",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Helm",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pedal",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rücklicht",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fahrradschloss",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schranke",
+    "hint": "Verkehr",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fallschirm",
+    "hint": "Verkehr",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Koffer",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Reisepass",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Landkarte",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Reiseführer",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flug",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zoll",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gepäck",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Handgepäck",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kreuzfahrt",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zelt",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlafsack",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hotel",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hostel",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ferienhaus",
+    "hint": "Reise",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Visum",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tourist",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Städtereise",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wanderung",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ausflug",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reisetasche",
+    "hint": "Reise",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Strandtuch",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Liegestuhl",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Souvenir",
+    "hint": "Urlaub",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Postkarte",
+    "hint": "Urlaub",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pool",
+    "hint": "Urlaub",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ferienwohnung",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schnorchel",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Taucherbrille",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rettungsring",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Luftmatratze",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reiseziel",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jetlag",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pauschalreise",
+    "hint": "Urlaub",
+    "difficulty": "medium"
+  }
+]

@@ -40,7 +40,9 @@ The same 16 topic slugs exist for both languages:
 | `fantasy-space-history` | fairy tales, myths, space, history |
 
 A word lives in exactly **one** file per language (tests reject duplicates
-across files). Max **200 entries per file**.
+across files). If a word fits several topics, it belongs to the topic listed
+**first** in the table above — except fruit, vegetables, nuts and herbs, which
+always go to `fruit-vegetables`. Max **200 entries per file**.
 
 ## Difficulty rubric
 
@@ -93,6 +95,12 @@ look again, not an automatic veto: *Zahnbürste* is rare in text but everybody
 knows it. Frequency also cannot tell a good game word from a bad one —
 *canvas* is more frequent than *strawberry*, but *strawberry* is the better
 easy word. Use judgement.
+
+Currently accepted flags (reviewed, everybody knows them): *Goldfish, Hippo,
+Jellyfish, Pyjamas, Swimsuit, Sandal, Slipper, Sneaker, Earring, Cauliflower,
+Snowman, Armchair, Dishwasher, Skyscraper, Skateboarding* (easy) and
+*Meerkat, Shoelace, Schnitzel, Tiramisu* (medium); German compounds such as
+*Zahnbürste, Radiergummi, Schultüte*.
 
 ## Editing workflow (for agents)
 

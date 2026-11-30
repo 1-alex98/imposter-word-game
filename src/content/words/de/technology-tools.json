@@ -1,0 +1,602 @@
+[
+  {
+    "word": "Telefon",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Handy",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Computer",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Laptop",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fernseher",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Radio",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kamera",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tablet",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kopfhörer",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lautsprecher",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fernbedienung",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ladekabel",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Batterie",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stecker",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kabel",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tastatur",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bildschirm",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Drucker",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Taschenlampe",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Glühbirne",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Taschenrechner",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spielkonsole",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Internet",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Roboter",
+    "hint": "Gerät",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rad",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magnet",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Strom",
+    "hint": "Technik",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Antenne",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hammer",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Säge",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schraubenzieher",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zange",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schraube",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nagel",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bohrer",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leiter",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seil",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spaten",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schaufel",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Harke",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Axt",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schubkarre",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klebeband",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kleber",
+    "hint": "Werkzeug",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Werkzeugkasten",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Maßband",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Holz",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Metall",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eisen",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stahl",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gold",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Silber",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Plastik",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gummi",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Beton",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ziegel",
+    "hint": "Material",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zement",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kupfer",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aluminium",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Alufolie",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Smartphone",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Smartwatch",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Router",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Webcam",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mikrofon",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Scanner",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Festplatte",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "USB-Stick",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Powerbank",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drohne",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Navigationsgerät",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Videokamera",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Beamer",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Satellitenschüssel",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kompass",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fernglas",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lupe",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mikroskop",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Teleskop",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Metalldetektor",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rauchmelder",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Alarmanlage",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Überwachungskamera",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Solarzelle",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Windrad",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Generator",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Transformator",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sicherung",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schalter",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Verlängerungskabel",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ladegerät",
+    "hint": "Gerät",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Maschine",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dynamo",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Laser",
+    "hint": "Technik",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kreissäge",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bohrmaschine",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Akkuschrauber",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schraubenschlüssel",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wasserwaage",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Feile",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hobel",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Meißel",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Brechstange",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kettensäge",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rasenmäher",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Heckenschere",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gartenschlauch",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vorhängeschloss",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Klebstoff",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flaschenzug",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wagenheber",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Luftpumpe",
+    "hint": "Werkzeug",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Marmor",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Granit",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Diamant",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bronze",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kunststoff",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karton",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Keramik",
+    "hint": "Material",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Porzellan",
+    "hint": "Material",
+    "difficulty": "medium"
+  }
+]

@@ -1,0 +1,557 @@
+[
+  {
+    "word": "Weihnachten",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Ostern",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Silvester",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Neujahr",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nikolaus",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Halloween",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Muttertag",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vatertag",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Valentinstag",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Heiligabend",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Karneval",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pfingsten",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Erntedank",
+    "hint": "Feiertag",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Allerheiligen",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Himmelfahrt",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karfreitag",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ostermontag",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Martinstag",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dreikönigstag",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Totensonntag",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fronleichnam",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Walpurgisnacht",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Faschingsdienstag",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rosenmontag",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aschermittwoch",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Advent",
+    "hint": "Feiertag",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weihnachtsbaum",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Adventskranz",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weihnachtsmann",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Osterhase",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Osterei",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wunderkerze",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Feuerwerk",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Maske",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kostüm",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Konfetti",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Geschenk",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Geschenkpapier",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schleife",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Weihnachtsmarkt",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krippe",
+    "hint": "Brauch",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Christbaumkugel",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weihnachtslied",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ostereiersuche",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Osterfeuer",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Maibaum",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Laternenumzug",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weihnachtsstern",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nussknacker",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Adventskalender",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Böller",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sternsinger",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Karnevalsumzug",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Girlande",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pappnase",
+    "hint": "Brauch",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Geburtstag",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hochzeit",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Party",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Feier",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fest",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Taufe",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Beerdigung",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kirmes",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Picknick",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Grillfest",
+    "hint": "Feier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Abschlussfeier",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Einschulung",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Straßenfest",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Oktoberfest",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stadtfest",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Volksfest",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schützenfest",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Polterabend",
+    "hint": "Feier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Junggesellenabschied",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hochzeitstag",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kindergeburtstag",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jahrestag",
+    "hint": "Feier",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Abiball",
+    "hint": "Feier",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jubiläum",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Konzert",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Festival",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Messe",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Brunch",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vernissage",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Richtfest",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gartenparty",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hochzeitsfeier",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Trauung",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Konfirmation",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kommunion",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Silberhochzeit",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wahl",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Demonstration",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Parade",
+    "hint": "Veranstaltung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Frühling",
+    "hint": "Zeit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sommer",
+    "hint": "Zeit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Herbst",
+    "hint": "Zeit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Winter",
+    "hint": "Zeit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wochenende",
+    "hint": "Zeit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mitternacht",
+    "hint": "Zeit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sommerferien",
+    "hint": "Zeit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jahreszeit",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schaltjahr",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sonnenwende",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zeitumstellung",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Brückentag",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Osterferien",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Herbstferien",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Weihnachtsferien",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pfingstferien",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jahreswechsel",
+    "hint": "Zeit",
+    "difficulty": "medium"
+  }
+]

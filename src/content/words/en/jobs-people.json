@@ -1,0 +1,542 @@
+[
+  {
+    "word": "Doctor",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Teacher",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nurse",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Police officer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Firefighter",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Farmer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Baker",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cook",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Waiter",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Driver",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pilot",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Singer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dancer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Painter",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Actor",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Student",
+    "hint": "person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boss",
+    "hint": "person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Worker",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mother",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Father",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sister",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brother",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Son",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Daughter",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Grandmother",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Grandfather",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Uncle",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Aunt",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cousin",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Husband",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wife",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Baby",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Friend",
+    "hint": "person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Neighbour",
+    "hint": "person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cleaner",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dentist",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Butcher",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fisherman",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mechanic",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Secretary",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cashier",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Judge",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lawyer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Thief",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Clown",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Magician",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Footballer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Barber",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gardener",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Postman",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Photographer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Journalist",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Scientist",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Engineer",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Manager",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Musician",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Model",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Guard",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hairdresser",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tour guide",
+    "hint": "job",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Twin",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Parent",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Child",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Guest",
+    "hint": "person",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boyfriend",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Girlfriend",
+    "hint": "family",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Surgeon",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pharmacist",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Veterinarian",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Plumber",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Electrician",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Carpenter",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Architect",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Butler",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lifeguard",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bartender",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Detective",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mayor",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "President",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Politician",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Banker",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Programmer",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pianist",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Conductor",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Referee",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Coach",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Librarian",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Professor",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Taxi driver",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sailor",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Captain",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Miner",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tailor",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Florist",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Babysitter",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Niece",
+    "hint": "family",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nephew",
+    "hint": "family",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bride",
+    "hint": "family",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Groom",
+    "hint": "family",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tourist",
+    "hint": "person",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Prisoner",
+    "hint": "person",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spy",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flight attendant",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Comedian",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Author",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bodyguard",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Burglar",
+    "hint": "job",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Teenager",
+    "hint": "person",
+    "difficulty": "medium"
+  }
+]

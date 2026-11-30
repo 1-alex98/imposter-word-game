@@ -1,0 +1,677 @@
+[
+  {
+    "word": "Küche",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wohnzimmer",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlafzimmer",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Badezimmer",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Keller",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dachboden",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flur",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Balkon",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Garage",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kinderzimmer",
+    "hint": "Zimmer",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Esszimmer",
+    "hint": "Zimmer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Terrasse",
+    "hint": "Zimmer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Arbeitszimmer",
+    "hint": "Zimmer",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tisch",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stuhl",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bett",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sofa",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schrank",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Regal",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sessel",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bank",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hocker",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kommode",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schreibtisch",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bücherregal",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kleiderschrank",
+    "hint": "Möbel",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Couchtisch",
+    "hint": "Möbel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nachttisch",
+    "hint": "Möbel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Garderobe",
+    "hint": "Möbel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tür",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fenster",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Treppe",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dach",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wand",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Boden",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Decke",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schlüssel",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Haus",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wohnung",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schornstein",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Klingel",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Briefkasten",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Aufzug",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zaun",
+    "hint": "Wohnung",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kamin",
+    "hint": "Wohnung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rollladen",
+    "hint": "Wohnung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vorhang",
+    "hint": "Wohnung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Heizung",
+    "hint": "Wohnung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Steckdose",
+    "hint": "Wohnung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Treppenhaus",
+    "hint": "Wohnung",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lampe",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Teppich",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kissen",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spiegel",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bild",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Uhr",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kerze",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Vase",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Regenschirm",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Besen",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eimer",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mülleimer",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Handtuch",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Seife",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bürste",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwamm",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Waschmaschine",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Staubsauger",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bügeleisen",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Badewanne",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dusche",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Toilette",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Waschbecken",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kleiderbügel",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wäschekorb",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Matratze",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Papierkorb",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stehlampe",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wäscheleine",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bettdecke",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Geschirrspüler",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wärmflasche",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nachtlicht",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Herd",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Backofen",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kühlschrank",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gefrierschrank",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spüle",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Topf",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pfanne",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Teller",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tasse",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Glas",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Becher",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Messer",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gabel",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Löffel",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schüssel",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Flasche",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kanne",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schneidebrett",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Toaster",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mikrowelle",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wasserkocher",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kaffeemaschine",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tablett",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Korb",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dose",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Deckel",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kochlöffel",
+    "hint": "Küche",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Salzstreuer",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eierbecher",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Untertasse",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reibe",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sieb",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nudelholz",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dosenöffner",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flaschenöffner",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Korkenzieher",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schneebesen",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pfannenwender",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Backblech",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Auflaufform",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schürze",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Topflappen",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mixer",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Küchenmaschine",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Brotmesser",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kaffeekanne",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tischdecke",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Serviette",
+    "hint": "Küche",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wecker",
+    "hint": "Haushalt",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hängematte",
+    "hint": "Möbel",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sparschwein",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fotoalbum",
+    "hint": "Haushalt",
+    "difficulty": "medium"
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "word": "Schule",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kirche",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Krankenhaus",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hochhaus",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schloss",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Burg",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Turm",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brücke",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rathaus",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Polizeistation",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gefängnis",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Museum",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kino",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Theater",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bibliothek",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Hütte",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stall",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Scheune",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kindergarten",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fabrik",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bauernhof",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Wolkenkratzer",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Moschee",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stadion",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Turnhalle",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schwimmbad",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Postamt",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Universität",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Leuchtturm",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Windmühle",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kloster",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Festung",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Villa",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Iglu",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Baumhaus",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Supermarkt",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bäckerei",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Metzgerei",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Apotheke",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Restaurant",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Café",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kiosk",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Friseursalon",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blumenladen",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Buchhandlung",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tankstelle",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Eisdiele",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Imbiss",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kaufhaus",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Markt",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bar",
+    "hint": "Geschäft",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Park",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spielplatz",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zoo",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Marktplatz",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Friedhof",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Zirkus",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Freibad",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Schulhof",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Parkplatz",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Brunnen",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Denkmal",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bushaltestelle",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Sportplatz",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jahrmarkt",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Fußgängerzone",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Dorf",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Stadt",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Innenstadt",
+    "hint": "Ort",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Opernhaus",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Konzerthalle",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kathedrale",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Synagoge",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kapelle",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pavillon",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mühle",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hochschule",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gericht",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Einkaufszentrum",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bunker",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sternwarte",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wachturm",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Werkstatt",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tempel",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Palast",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Parlament",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Casino",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Disco",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sauna",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Juwelier",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Optiker",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reisebüro",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schuhgeschäft",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Reinigung",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gärtnerei",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Baumarkt",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Drogerie",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Möbelhaus",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Antiquariat",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Flohmarkt",
+    "hint": "Geschäft",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Aussichtspunkt",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Skatepark",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Campingplatz",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Vergnügungspark",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Wochenmarkt",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Naturpark",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schrebergarten",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fußballplatz",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Schlosspark",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Altstadt",
+    "hint": "Ort",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Feuerwache",
+    "hint": "Gebäude",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Altersheim",
+    "hint": "Gebäude",
+    "difficulty": "medium"
+  }
+]

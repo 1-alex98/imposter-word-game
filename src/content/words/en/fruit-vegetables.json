@@ -1,0 +1,402 @@
+[
+  {
+    "word": "Apple",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Banana",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Orange",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lemon",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Strawberry",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cherry",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Grape",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pear",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Peach",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Plum",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pineapple",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Watermelon",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Melon",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mango",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Coconut",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Kiwi",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lime",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Raspberry",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Blueberry",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tomato",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Potato",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Carrot",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Onion",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Garlic",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cucumber",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pepper",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Corn",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pumpkin",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mushroom",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cabbage",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Spinach",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Broccoli",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Peas",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bean",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lettuce",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cauliflower",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Nut",
+    "hint": "nut",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Peanut",
+    "hint": "nut",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Walnut",
+    "hint": "nut",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Almond",
+    "hint": "nut",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Avocado",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Olive",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chili",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Radish",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Celery",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ginger",
+    "hint": "vegetable",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Apricot",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Fig",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pomegranate",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Grapefruit",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mandarin",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Blackberry",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cranberry",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rhubarb",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Zucchini",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Eggplant",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Asparagus",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pistachio",
+    "hint": "nut",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hazelnut",
+    "hint": "nut",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cashew",
+    "hint": "nut",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chestnut",
+    "hint": "nut",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Basil",
+    "hint": "herb",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Parsley",
+    "hint": "herb",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Mint",
+    "hint": "herb",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Rosemary",
+    "hint": "herb",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Oregano",
+    "hint": "herb",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sweet potato",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Artichoke",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Brussels sprout",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Papaya",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Passion fruit",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dragon fruit",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Raisin",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tangerine",
+    "hint": "fruit",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Macadamia",
+    "hint": "nut",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bell pepper",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jalapeno",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Spring onion",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Berry",
+    "hint": "fruit",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Red cabbage",
+    "hint": "vegetable",
+    "difficulty": "medium"
+  }
+]
